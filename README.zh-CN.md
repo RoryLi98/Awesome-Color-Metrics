@@ -6,7 +6,7 @@
 
 **色差与对比度评测文献库，按像素配准要求组织，收录论文、代码与工具箱实现。**
 
-[![entries](https://img.shields.io/badge/entries-164-blue)](#论文与指标) [![with code](https://img.shields.io/badge/with%20code-91-0a7bbb)](CODE.zh-CN.md) [![misalignment-tolerant](https://img.shields.io/badge/misalignment--tolerant-58-2ea44f)](#按配准要求选择指标)
+[![entries](https://img.shields.io/badge/entries-167-blue)](#论文与指标) [![with code](https://img.shields.io/badge/with%20code-93-0a7bbb)](CODE.zh-CN.md) [![misalignment-tolerant](https://img.shields.io/badge/misalignment--tolerant-58-2ea44f)](#按配准要求选择指标)
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [交互网页](https://ruilin.li/Awesome-Color-Metrics/zh-CN.html) · [实现索引](CODE.zh-CN.md) · [色差指标入门](guide/color-metrics-101.zh-CN.md) · [参与贡献](CONTRIBUTING.zh-CN.md)**
 
@@ -14,9 +14,9 @@
 
 本列表围绕一个实际问题组织文献：**参考图像与待测图像是否必须逐像素配准？** 收录色差公式与均匀色空间、空间视觉模型、摄影图像感知色差、对比度与色调、分布与深度特征指标，以及白平衡误差、测试图卡和评测协议。每个条目注明配准要求、颜色敏感性、输出形式及实现来源。
 
-现有 **164 条记录**，其中 **91 条带可用实现**（官方、工具箱或第三方），**58 条标为容忍小幅错位或无需像素配准**，另有 **15 个数据集**。每篇文献只归入一个主分类，导航分组不增加重复计数。
+现有 **167 条记录**，其中 **93 条带可用实现**（官方、工具箱或第三方），**58 条标为容忍小幅错位或无需像素配准**，另有 **16 个数据集**。每篇文献只归入一个主分类，导航分组不增加重复计数。
 
-**文献更新：2026-11-06；全库链接检查：2026-10-11。** 两者分别记录；详见[来源与更新说明](guide/literature-update-2026-11-06.zh-CN.md)。
+**文献更新：2026-11-26；全库链接检查：2026-10-11。** 两者分别记录；详见[来源与更新说明](guide/literature-update-2026-11-26.zh-CN.md)。
 
 **阅读方式。** 正式英文标题用于核对文献，下方提供中文译名、摘要与备注。各分类按配准要求分组，组内优先列出有实现的条目，再按年份降序。专用色差、风格匹配、颜色真实感和语义相似性测量的对象不同，应结合备注使用。
 
@@ -28,7 +28,7 @@
 - [论文与指标](#论文与指标)
   - [色差公式与均匀色空间](#色差公式与均匀色空间)（23 条）
   - [空间视觉与可见性色差](#空间视觉与可见性色差)（11 条）
-  - [考虑颜色的全参考图像质量评价](#考虑颜色的全参考图像质量评价)（11 条）
+  - [考虑颜色的全参考图像质量评价](#考虑颜色的全参考图像质量评价)（12 条）
   - [对比度、色调与动态范围](#对比度色调与动态范围)（10 条）
   - [摄影图像的感知色差](#摄影图像的感知色差)（11 条）
   - [全局统计与颜色直方图](#全局统计与颜色直方图)（10 条）
@@ -37,7 +37,7 @@
   - [非配准真值的评测协议](#非配准真值的评测协议)（16 条）
   - [白平衡与光源估计误差](#白平衡与光源估计误差)（5 条）
   - [测试图卡与相机标准](#测试图卡与相机标准)（17 条）
-  - [基准、心理物理与综述](#基准心理物理与综述)（17 条）
+  - [基准、心理物理与综述](#基准心理物理与综述)（19 条）
 - [数据集](#数据集)
 - [工具与程序库](#工具与程序库)
 - [学习资料](#学习资料)
@@ -83,7 +83,7 @@ flowchart TD
 |:--|--:|--:|--:|--:|--:|--:|
 | ΔE 公式与色空间 | · | · | · | · | 23 | 23 |
 | 空间色差与 VDP | 11 | · | · | · | · | 11 |
-| 彩色全参考 IQA | 11 | · | · | · | · | 11 |
+| 彩色全参考 IQA | 12 | · | · | · | · | 12 |
 | 对比度与色调 | 7 | · | 2 | · | 1 | 10 |
 | 摄影图像色差 | 4 | 5 | 2 | · | · | 11 |
 | 直方图与全局统计 | · | 1 | 9 | · | · | 10 |
@@ -92,7 +92,8 @@ flowchart TD
 | 非配准评测协议 | 13 | 2 | 1 | · | · | 16 |
 | 白平衡误差 | · | · | 5 | · | · | 5 |
 | 图卡与相机标准 | 2 | · | · | 15 | · | 17 |
-| **合计** | **50** | **16** | **42** | **15** | **24** | **147** |
+| 基准与综述 | 1 | · | · | · | · | 1 |
+| **合计** | **52** | **16** | **42** | **15** | **24** | **149** |
 
 ## 研究脉络
 
@@ -163,10 +164,11 @@ flowchart TD
 
 在已配准图像对上结合颜色、对比度与结构进行评价，涵盖 FSIMc、VSI、LPIPS 和 EDOKS。部分方法可分离颜色与纹理证据，但单一质量分数不能完整解释变化来源。
 
-**需要像素配准（11）**
+**需要像素配准（12）**
 
 | 论文与指标 | 发表信息 | 颜色与输出 | 实现 |
 |:--|:--|:--|:--|
+| **[Rethinking Perceptual Similarity for Remote Sensing: Multi-Layer Attention Scoring and Human Preference Benchmarking](https://arxiv.org/abs/2611.21816)**<br>RSPD：面向遥感的多层注意力感知距离与人类偏好基准<br><sub>RSPD · 针对自然图像感知指标迁移到遥感时的不足，平均七个经校准的 RemoteCLIP 注意力层距离，并在多种生成任务的人类参考条件偏好上评测；有序错位基准用于检验保真度，分数并非经校准的摄影色差。 <i>备注：需要对应的 RGB 视图，不自动进行地理配准或切块；基准图像尚待发布，仓库提供代码、固定标签与评测元数据。作者注明已获 WACV 2027 接收。</i></sub> | WACV 2027 | 部分颜色敏感<br><sub>分数</sub> | [GitHub](https://github.com/pubgeo/rspd) |
 | **[A new image similarity metric for a perceptual and transparent geometric and chromatic assessment](https://doi.org/10.1007/s44163-026-02424-4)**<br>用于可解释几何与颜色评价的新图像相似度指标<br><sub>EDOKS · 为分离纹理和颜色误差，将聚类后的 Gabor 能量特征 EMD 与逐像素 Oklab 平均距离结合，输出相似度及独立证据图，并用 BAPPS 判断评价。 <i>备注：纹理项比较分布，但 Oklab 颜色项仍需要像素对应。2026 年 10 月发表；预印本为 arXiv:2601.19680。</i></sub> | Discover Artif Intell 2026 | 显式颜色建模<br><sub>分项结果</sub> | [GitHub](https://github.com/antdimarino/EDOKS) |
 | **[The Unreasonable Effectiveness of Deep Features as a Perceptual Metric](https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.html)**<br>深度特征作为感知指标的有效性研究<br><sub>LPIPS · 在对应空间位置上计算归一化深度特征的加权 L2 距离，并以 BAPPS 人类二选一判断标定。 <i>备注：逐位置比较使其对错位敏感；可参阅深度特征分类中的 ST-LPIPS 与 E-LPIPS。</i></sub> | CVPR 2018 | 部分颜色敏感<br><sub>差异图</sub> | [GitHub](https://github.com/richzhang/PerceptualSimilarity)<br><sub>[pip · `lpips`](https://pypi.org/project/lpips/)<br>[pyiqa · `lpips`](https://github.com/chaofengc/IQA-PyTorch)</sub> |
 | **[PieAPP: Perceptual Image-Error Assessment through Pairwise Preference](https://openaccess.thecvf.com/content_cvpr_2018/html/Prashnani_PieAPP_Perceptual_Image-Error_CVPR_2018_paper.html)**<br>PieAPP：通过成对偏好评价感知图像误差<br><sub>PieAPP · 从成对偏好概率学习图像块感知误差，再使用学习得到的权重汇聚。</sub> | CVPR 2018 | 部分颜色敏感<br><sub>分数</sub> | [GitHub](https://github.com/prashnani/PerceptualImageError)<br><sub>[pyiqa · `pieapp`](https://github.com/chaofengc/IQA-PyTorch)<br>[piq · `PieAPP`](https://github.com/photosynthesis-team/piq)</sub> |
@@ -412,10 +414,17 @@ flowchart TD
 
 评价指标本身的研究，包括颜色判别与阈上容限、色差模型比较、直方图和重定向评价、多模态模型测试及彩色图像质量综述。
 
-**研究与综述（17）**
+**需要像素配准（1）**
 
 | 论文与指标 | 发表信息 | 颜色与输出 | 实现 |
 |:--|:--|:--|:--|
+| **[Diagnosing and Correcting Skin-Tone Color Casts in Ultra-Lightweight Photo Retouching Networks](https://arxiv.org/abs/2611.22106)**<br>超轻量修图网络肤色偏色的诊断与校正<br><sub>Skin-tone cast diagnostic protocol · 针对整图 PSNR／SSIM 难以反映肤色偏色的问题，以真值为锚、排除白平衡操作，分析皮肤区域的有符号颜色偏差；非对称绿色过量损失可减轻偏绿，却可能过度校正中性肤色，减少单轴偏差不等于改善总体色彩保真。 <i>备注：校正针对有符号的绿–品红偏差，不代表总体肤色保真；应同时报告区域 CIEDE2000、中性输入过度校正及整图分数，尚未核实到公开实现。</i></sub> | ACCV 2026 | 显式颜色建模<br><sub>分项结果</sub> | — |
+
+**研究与综述（18）**
+
+| 论文与指标 | 发表信息 | 颜色与输出 | 实现 |
+|:--|:--|:--|:--|
+| **[An acousto-optic colorimeter for color psychophysics](https://arxiv.org/abs/2611.09144)**<br>用于颜色心理物理实验的声光色度仪<br><sub>Acousto-optic colorimeter validation · 针对固定显示器基色限制色差实验色域的问题，验证可编程四波段声光刺激发生器，并比较基色选择准则；通过仪器测量及个体观察者仿真量化复现精度与观察者差异，属于实验测量研究，并非整图色差分数。 <i>备注：公开代码用于仪器建模与已发布测量分析，不控制物理硬件；所报精度取决于标定、刺激中心及观察者选择。</i></sub> | arXiv 2026 | — | [GitHub](https://github.com/createcolor/aoc-color-psychophysics) |
 | **[Measurement of the relationship between perceived and computed color differences](https://doi.org/10.1364/JOSAA.24.001823)**<br>感知色差与计算色差关系的测量<br><sub>STRESS · 用 STRESS 检验色差公式与视觉数据的一致性，0 表示完全一致，并提供检验两个公式差异是否显著的统计方法。</sub> | JOSA A 2007 | — | <sub>[colour · `index_stress`](https://github.com/colour-science/colour)</sub> |
 | **[ISO 20462-3:2012 Photography — Psychophysical experimental methods for estimating image quality — Part 3: Quality ruler method](https://www.iso.org/standard/54617.html)**<br>ISO 20462-3:2012 摄影：图像质量估计的心理物理实验方法，第 3 部分：质量标尺法<br><sub>ISO 20462-3 quality ruler · 观察者将待测图像与经过标定的一系列标尺图像比较，得到以一个恰可察觉差异为单位的标准质量量表 SQS 分数；第 1、2 部分分别介绍总览及三元比较。 <i>备注：IEEE 1858 CPIQ 的 JND 量表通过此类实验进行标定。</i></sub> | ISO 2012 | — | 标准文档 |
 | **[Review of Measures Used for Evaluating Color Difference Models](https://arxiv.org/abs/2601.13402)**<br>色差模型评价方法综述<br><sub>Color-difference model evaluation review · 为避免任意方向采样，以完整椭球积分比较预测和实测判别椭球，分析坐标不变性、尺度优化，以及 STRESS、gamma 类和几何指标的差异。 <i>备注：评价的是局部颜色判别模型，并非新的图像对指标。</i></sub> | arXiv 2026 | — | — |
@@ -453,6 +462,7 @@ flowchart TD
 | RetargetMe | 2010 | 多种重定向方法的结果及用户研究排名<br><sub>未单列规模</sub> | 评价参考与结果几何差异较大时的指标，包括 DeepSSIM、BDS 和 EMD<br>[访问数据](https://people.csail.mit.edu/mrub/retargetme/) |
 | CFD (Color Fidelity Dataset) | 2026 | 按颜色真实感等级排序的真实照片与文本生成图像<br><sub>超过 130 万幅图像</sub> | 训练和测试生成图像的颜色保真度与真实感指标<br>[访问数据](https://huggingface.co/datasets/Nineve/CFD_dataset) |
 | NVS-NAR-IQA | 2026 | 在 17 个 NeRFStudio 场景中由三种 NeRF 与两种高斯泼溅模型渲染的新视角，针对已配准或邻近非配准视角进行判断<br><sub>1,035 组三元组，含专家强制选择投票</sub> | 测试接受非配准参考的 NOVA、CrossScore、ST-LPIPS 等指标；通过 Google 表单申请访问<br>[访问数据](https://live.ece.utexas.edu/research/NVS_NAR_IQA/NVS-NAR-IQA.html) |
+| AOC colorimeter validation data | 2026 | 可编程声光色度仪与参考显示器的标定、光谱及重复 xyY 颜色对测量<br><sub>五个 CIE 颜色中心；声光验证包含跨 54 小时的 14 个测量块</sub> | 复现刺激精度及观察者相关的色差实验；提供测量数据与设备模型，并非摄影色差基准<br>[访问数据](https://github.com/createcolor/aoc-color-psychophysics#data) |
 
 ## 工具与程序库
 
@@ -506,7 +516,7 @@ flowchart TD
 
 ## 关于本列表
 
-文献来自相关研究的引用、arXiv 与 Crossref 检索、作者页面和官方仓库，以及相机测量标准。核验依据与局限见[更新记录](guide/literature-update-2026-11-06.zh-CN.md)。这不是穷尽所有会议期刊的系统综述；仅因接收 RGB 输入或使用分布统计，不能推断指标一定对色差敏感或对错位不变。
+文献来自相关研究的引用、arXiv 与 Crossref 检索、作者页面和官方仓库，以及相机测量标准。核验依据与局限见[更新记录](guide/literature-update-2026-11-26.zh-CN.md)。这不是穷尽所有会议期刊的系统综述；仅因接收 RGB 输入或使用分布统计，不能推断指标一定对色差敏感或对错位不变。
 
 ## 许可
 

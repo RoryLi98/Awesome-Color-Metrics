@@ -4,7 +4,7 @@
 
 [English](CODE.md) · [简体中文](CODE.zh-CN.md)
 
-All 91 entries in [Awesome Color Metrics](README.md) with runnable code, first grouped by package so you can see what one `pip install` gives you, then by section. Full link audit: 2026-10-11; [literature update: 2026-11-06](guide/literature-update-2026-11-06.md).
+All 93 entries in [Awesome Color Metrics](README.md) with runnable code, first grouped by package so you can see what one `pip install` gives you, then by section. Full link audit: 2026-10-11; [literature update: 2026-11-26](guide/literature-update-2026-11-26.md).
 
 ## By Package
 
@@ -64,6 +64,7 @@ All 91 entries in [Awesome Color Metrics](README.md) with runnable code, first g
 
 | Entry | Venue | Alignment | Official code | Other implementations |
 |:--|:--|:--|:--|:--|
+| **[RSPD](https://arxiv.org/abs/2611.21816)** | WACV 2027 | Needs pixel alignment | [GitHub](https://github.com/pubgeo/rspd)<br><sub>PyTorch</sub> | — |
 | **[EDOKS](https://doi.org/10.1007/s44163-026-02424-4)** | Discover Artif Intell 2026 | Needs pixel alignment | [GitHub](https://github.com/antdimarino/EDOKS)<br><sub>Python / C</sub> | — |
 | **[LPIPS](https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.html)** | CVPR 2018 | Needs pixel alignment | [GitHub](https://github.com/richzhang/PerceptualSimilarity)<br><sub>PyTorch</sub> | [pip · `lpips`](https://pypi.org/project/lpips/)<br>[pyiqa · `lpips`](https://github.com/chaofengc/IQA-PyTorch) |
 | **[PieAPP](https://openaccess.thecvf.com/content_cvpr_2018/html/Prashnani_PieAPP_Perceptual_Image-Error_CVPR_2018_paper.html)** | CVPR 2018 | Needs pixel alignment | [GitHub](https://github.com/prashnani/PerceptualImageError)<br><sub>TensorFlow / PyTorch</sub> | [pyiqa · `pieapp`](https://github.com/chaofengc/IQA-PyTorch)<br>[piq · `PieAPP`](https://github.com/photosynthesis-team/piq) |
@@ -176,4 +177,5 @@ All 91 entries in [Awesome Color Metrics](README.md) with runnable code, first g
 
 | Entry | Venue | Alignment | Official code | Other implementations |
 |:--|:--|:--|:--|:--|
+| **[Acousto-optic colorimeter validation](https://arxiv.org/abs/2611.09144)** | arXiv 2026 | — | [GitHub](https://github.com/createcolor/aoc-color-psychophysics)<br><sub>Python</sub> | — |
 | **[STRESS](https://doi.org/10.1364/JOSAA.24.001823)** | JOSA A 2007 | — | — | [colour · `index_stress`](https://github.com/colour-science/colour) |

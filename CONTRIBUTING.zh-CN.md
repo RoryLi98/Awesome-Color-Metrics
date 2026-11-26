@@ -14,6 +14,8 @@
    pip install -r requirements.txt
    python scripts/build.py
    python scripts/build.py --check
+   python scripts/check_site.py
+   node --test scripts/check_site_logic.cjs
    ```
 
 4. 一起提交数据与六个生成文件：`README.md`、`README.zh-CN.md`、`CODE.md`、`CODE.zh-CN.md`、`docs/index.html`、`docs/zh-CN.html`。CI 会检查数据合法性、翻译完整性及生成文件是否过期。
@@ -41,6 +43,8 @@
 | `data/resources.yaml` | 教程、书籍与相关列表 |
 | `data/trends.yaml` | 研究脉络 |
 | `data/categories.yaml`、`data/navigation.yaml` | 分类说明与侧栏分组 |
+| `data/catalog.yaml` | 有来源的日期、文献类型、子方向、BibTeX 与论文—数据集关联 |
+| `data/taxonomy.yaml` | 中英文共用的文献类型与子方向词表 |
 
 每篇文献只有一个主分类。选择其主要贡献所在的文件，构建程序负责排序；侧栏分组必须完整覆盖各分类且不得重复。
 
@@ -100,6 +104,23 @@
 | `no-code` | 本次检索未确认公开实现 |
 
 检查实际实现文件与发布说明，不能仅凭仓库存在就标为 `code`。构建会拒绝 `toolbox` 没有 `impl`、`no-code` 却带 `code` 等不一致记录。可用实现统计包含 `code`、`toolbox`、`unofficial`，不包含待发布仓库。
+
+## 目录标注与时间
+
+在 `data/catalog.yaml` 中以条目的准确 `name` 为键。`types` 与 `subtopics` 使用
+`data/taxonomy.yaml` 的词表，并填写 `classification_source` 与简短的 `classification_evidence`。
+主分类组织研究方向，文献类型可交叉，不应因此重复收录文献。
+
+完整 `first_published` 日期必须有 `date_source`，优先原始出版或 arXiv 首次投稿日期，不能使用最新修订日。
+缺少月日时保持未知。`added` / `added_source`、`resources_updated` / `resources_source`
+记录有证据的目录事件，不能由文件搬迁日期反推历史收录或代码发布日期。
+
+`bibtex` 须配套 `bibtex_source`，保留核实过的作者／编者和原始文献信息。`datasets` 使用
+`data/datasets.yaml` 中的准确名称，并提供 `dataset_source`、`dataset_evidence`；
+不能根据名称相似或偶然提及推断使用关系。缺失标签代表尚未标注，研究或协议可不适用全部指标输入／输出标签。
+
+修改浏览逻辑时，应检查中英文、桌面与手机宽度、组合筛选、收藏、单篇链接、实际引用下载及数据集反查。
+JavaScript 测试需要 Node.js 20 或更新版本。同源的中英文页面共用本地收藏。
 
 ## 翻译与写作
 

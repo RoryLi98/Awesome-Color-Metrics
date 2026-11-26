@@ -1,3 +1,17 @@
+- name: Acousto-optic colorimeter validation
+  title: An acousto-optic colorimeter for color psychophysics
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2611.09144
+  status: code
+  tldr: To extend color-difference experiments beyond fixed display primaries, validates a programmable four-band
+    acousto-optic stimulus generator and compares primary-selection criteria. Instrument measurements and individual-observer
+    simulations quantify reproduction accuracy and observer disagreement; this is an experimental measurement study,
+    not a whole-image difference score.
+  code: https://github.com/createcolor/aoc-color-psychophysics
+  framework: Python
+  note: The public code models the instrument and analyses released measurements; it does not operate the physical
+    hardware. Published accuracy depends on calibration, stimulus centers and observer selection.
 # study: one entry per paper; `align` and `color` are optional in this section
 - name: Color-difference model evaluation review
   title: Review of Measures Used for Evaluating Color Difference Models
@@ -139,3 +153,17 @@
   status: spec
   tldr: Observers place a test image against a calibrated series of ruler images, giving scores on the Standard Quality Scale (SQS), whose unit is one just-noticeable difference; parts 1 and 2 cover the overview and the triplet comparison method.
   note: The JND scale of IEEE 1858 CPIQ is calibrated with this kind of experiment.
+- name: Skin-tone cast diagnostic protocol
+  title: Diagnosing and Correcting Skin-Tone Color Casts in Ultra-Lightweight Photo Retouching Networks
+  venue: ACCV
+  year: 2026
+  paper: https://arxiv.org/abs/2611.22106
+  status: no-code
+  tldr: To expose skin casts hidden by whole-frame PSNR/SSIM, uses a ground-truth-anchored, white-balance-free protocol
+    and skin-region signed color diagnostics. An asymmetric green-excess loss reduces green casts but can overcorrect
+    neutral skin; signed bias reduction is distinct from total color fidelity.
+  align: pixel
+  color: chromatic
+  output: components
+  note: The correction targets signed green–magenta bias, not total skin-color fidelity; report regional CIEDE2000
+    and neutral-input overcorrection alongside whole-frame scores. No public implementation was verified.

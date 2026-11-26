@@ -16,6 +16,8 @@ please **do not edit the generated files by hand**.
    pip install -r requirements.txt
    python scripts/build.py
    python scripts/build.py --check
+   python scripts/check_site.py
+   node --test scripts/check_site_logic.cjs
    ```
 
 4. Commit the YAML change together with all six regenerated English/Chinese files listed below, and open a
@@ -44,6 +46,8 @@ Not comfortable with a PR? Open an issue with the [Add a metric](https://github.
 | `data/datasets.yaml` | Datasets |
 | `data/tools.yaml` | Tools & libraries |
 | `data/resources.yaml` | Tutorials, books, related lists |
+| `data/catalog.yaml` | Source-backed dates, publication types, subtopics, BibTeX and paper–dataset links |
+| `data/taxonomy.yaml` | Shared English/Chinese publication-type and subtopic vocabulary |
 
 If an entry fits several sections, put it where its main contribution is. Entry order inside a file does not matter;
 the build sorts them.
@@ -104,6 +108,26 @@ mechanism compares positions, use `pixel` and say so in `note`.
 
 The build refuses entries that break these rules (for example `status: toolbox` without any `impl`, or a `code`
 URL on a `no-code` entry).
+
+## Catalog annotations and dates
+
+Use each metric's exact `name` as its key in `data/catalog.yaml`. Add `types` and `subtopics` from
+`data/taxonomy.yaml`, with `classification_source` and a short `classification_evidence`. The primary
+category identifies the research area; publication types can overlap without duplicating a paper.
+
+Record a complete `first_published` date only when supported by `date_source`; prefer the earliest
+documented publication or first arXiv submission, not the latest revision. Leave unknown month/day absent.
+`added` / `added_source` and `resources_updated` / `resources_source` describe documented catalog events,
+not inferred historical release dates. Do not backfill them from file moves.
+
+Keep BibTeX in `bibtex` with `bibtex_source`, using verified authors/editors and source metadata.
+Associate datasets by their exact `data/datasets.yaml` names using `datasets`, `dataset_source` and
+`dataset_evidence`; a mention or similar name is not evidence of use. Missing annotations stay unknown,
+and measurements/protocols need not have all metric input/output labels.
+
+When changing browsing code, also check both languages, desktop and phone widths, combined filters,
+reading lists, single-paper links, citation downloads and dataset reverse links. Node.js 20 or newer
+is required for the JavaScript tests. Both pages share a local reading list on the same origin.
 
 ## What belongs here
 

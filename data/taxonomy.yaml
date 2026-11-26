@@ -1,0 +1,25 @@
+types:
+  metric: {en: Metric / formula, zh-CN: 指标 / 公式}
+  color-space: {en: Color space / appearance model, zh-CN: 色彩空间 / 外观模型}
+  protocol: {en: Evaluation / measurement protocol, zh-CN: 评测 / 测量协议}
+  standard: {en: Standard / recommendation, zh-CN: 标准 / 建议书}
+  benchmark: {en: Benchmark, zh-CN: 基准}
+  dataset: {en: Dataset / measurements, zh-CN: 数据集 / 测量数据}
+  evaluation: {en: Psychophysics / evaluation study, zh-CN: 心理物理 / 评测研究}
+  survey: {en: Survey / review, zh-CN: 综述}
+subtopics:
+  local-discrimination: {en: Local color discrimination, zh-CN: 局部颜色判别}
+  photographic-color: {en: Photographic color difference, zh-CN: 摄影图像色差}
+  hdr-wcg: {en: HDR / wide gamut, zh-CN: HDR / 广色域}
+  spatial-visibility: {en: Spatial visibility, zh-CN: 空间可见差异}
+  tone-contrast: {en: Tone / contrast, zh-CN: 色调 / 对比度}
+  distribution: {en: Distribution / histogram distances, zh-CN: 分布 / 直方图距离}
+  alignment-evaluation: {en: Alignment-aware evaluation, zh-CN: 配准感知评测}
+  white-balance: {en: Illuminant / white-balance error, zh-CN: 光源 / 白平衡误差}
+  chart-measurement: {en: Test-chart measurements, zh-CN: 图卡测量}
+  color-realism: {en: Color realism / fidelity, zh-CN: 颜色真实感 / 保真}
+  style-similarity: {en: Tone / style similarity, zh-CN: 色调 / 风格相似度}
+  text-conditioned: {en: Text-conditioned judgments, zh-CN: 文本条件化判断}
+  reference-geometry: {en: Geometrically different references, zh-CN: 几何不同的参考图像}
+  regional-color: {en: Regional / skin color, zh-CN: 区域 / 肤色}
+  observer-variation: {en: Observer / context dependence, zh-CN: 观察者 / 情境差异}

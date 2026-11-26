@@ -18,8 +18,18 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --config lychee.toml README.md CODE.md CONTRIBUTING.md guide/color-metrics-101.md
+          args: >-
+            --config lychee.toml
+            README.md README.zh-CN.md CODE.md CODE.zh-CN.md
+            CONTRIBUTING.md CONTRIBUTING.zh-CN.md
+            guide/color-metrics-101.md guide/color-metrics-101.zh-CN.md
           fail: false
+      - name: Preserve the link report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-check-report
+          path: ./lychee/out.md
       - name: Open an issue with the report
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5

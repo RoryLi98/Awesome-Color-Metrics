@@ -1,7 +1,8 @@
 # Settings for the weekly link check (.github/workflows/links.yml).
-max_concurrency = 8
-max_retries = 2
-timeout = 30
+max_concurrency = 4
+max_retries = 3
+timeout = 60
+retry_wait_time = 3
 # Many publishers and file hosts answer bots with 403 / 429; treat those as reachable.
 accept = ["200..=299", "403", "429"]
 exclude = [

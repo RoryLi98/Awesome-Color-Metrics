@@ -2,7 +2,7 @@
 
 # 实现索引
 
-收录 [Awesome Color Metrics](README.zh-CN.md) 中 **91 条带实现的记录**，包括官方、工具箱与明确标注的第三方实现。
+收录 [Awesome Color Metrics](README.zh-CN.md) 中 **93 条带实现的记录**，包括官方、工具箱与明确标注的第三方实现。
 
 [English](CODE.md) · [简体中文](CODE.zh-CN.md) · [中文交互网页](docs/zh-CN.html)
 
@@ -66,6 +66,7 @@
 
 | 指标 | 发表信息 | 配准要求 | 官方或第三方代码 | 其他实现 |
 |:--|:--|:--|:--|:--|
+| **[RSPD](https://arxiv.org/abs/2611.21816)**<br><sub>RSPD：面向遥感的多层注意力感知距离与人类偏好基准</sub> | WACV 2027 | 需要像素配准 | [代码](https://github.com/pubgeo/rspd) | — |
 | **[EDOKS](https://doi.org/10.1007/s44163-026-02424-4)**<br><sub>用于可解释几何与颜色评价的新图像相似度指标</sub> | Discover Artif Intell 2026 | 需要像素配准 | [代码](https://github.com/antdimarino/EDOKS) | — |
 | **[LPIPS](https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.html)**<br><sub>深度特征作为感知指标的有效性研究</sub> | CVPR 2018 | 需要像素配准 | [代码](https://github.com/richzhang/PerceptualSimilarity) | [pip · `lpips`](https://pypi.org/project/lpips/)<br>[pyiqa · `lpips`](https://github.com/chaofengc/IQA-PyTorch) |
 | **[PieAPP](https://openaccess.thecvf.com/content_cvpr_2018/html/Prashnani_PieAPP_Perceptual_Image-Error_CVPR_2018_paper.html)**<br><sub>PieAPP：通过成对偏好评价感知图像误差</sub> | CVPR 2018 | 需要像素配准 | [代码](https://github.com/prashnani/PerceptualImageError) | [pyiqa · `pieapp`](https://github.com/chaofengc/IQA-PyTorch)<br>[piq · `PieAPP`](https://github.com/photosynthesis-team/piq) |
@@ -178,4 +179,5 @@
 
 | 指标 | 发表信息 | 配准要求 | 官方或第三方代码 | 其他实现 |
 |:--|:--|:--|:--|:--|
+| **[Acousto-optic colorimeter validation](https://arxiv.org/abs/2611.09144)**<br><sub>用于颜色心理物理实验的声光色度仪</sub> | arXiv 2026 | 不适用 | [代码](https://github.com/createcolor/aoc-color-psychophysics) | — |
 | **[STRESS](https://doi.org/10.1364/JOSAA.24.001823)**<br><sub>感知色差与计算色差关系的测量</sub> | JOSA A 2007 | 不适用 | — | [colour · `index_stress`](https://github.com/colour-science/colour) |

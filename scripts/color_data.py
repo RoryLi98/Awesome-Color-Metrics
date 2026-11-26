@@ -7,6 +7,8 @@ from __future__ import annotations
 import datetime as _dt
 import pathlib
 import re
+import hashlib
+from urllib.parse import urlsplit, unquote
 
 import yaml
 
@@ -85,6 +87,8 @@ def load():
         tools=_load(DATA / 'tools.yaml'),
         resources=_load(DATA / 'resources.yaml'),
         trends=_load(DATA / 'trends.yaml'),
+        catalog=_load(DATA / 'catalog.yaml'),
+        taxonomy=_load(DATA / 'taxonomy.yaml'),
     )
 
 
@@ -97,11 +101,20 @@ def validate(d) -> list[str]:
         errs.append(f'data/metrics/{extra}.yaml is not listed in data/categories.yaml')
     this_year = _dt.date.today().year
     seen: dict[str, str] = {}
+    publications, anchors = {}, set()
     for cid, items in d['metrics'].items():
         if not isinstance(items, list):
             errs.append(f'data/metrics/{cid}.yaml must be a YAML list')
             continue
         for i, p in enumerate(items):
+            key = publication_key(p['paper'])
+            if key in publications:
+                errs.append(f'Duplicate publication: {p["name"]} and {publications[key]}')
+            publications[key] = p['name']
+            anchor = paper_id(p)
+            if anchor in anchors:
+                errs.append(f'Duplicate paper anchor: {anchor}')
+            anchors.add(anchor)
             where = f"data/metrics/{cid}.yaml #{i + 1} ({p.get('name', '?')})"
             for k in REQUIRED:
                 if p.get(k) in (None, ''):
@@ -141,6 +154,41 @@ def validate(d) -> list[str]:
             if name in seen:
                 errs.append(f'{where}: name duplicates {seen[name]}')
             seen[name] = where
+    names = {p['name'] for _, p in all_metrics(d)}
+    dataset_names = {ds['name'] for ds in d['datasets']}
+    for field in ('types', 'subtopics'):
+        for key, labels in d['taxonomy'][field].items():
+            if set(labels) != {'en', 'zh-CN'} or any(not isinstance(v, str) or not v.strip() for v in labels.values()):
+                errs.append(f'Taxonomy {field}/{key} needs both language labels')
+    for name, meta in d['catalog'].items():
+        if name not in names:
+            errs.append(f'Catalog metadata has no entry: {name}')
+        for field, source in [('first_published','date_source'),('added','added_source'),('resources_updated','resources_source')]:
+            if meta.get(field):
+                try:
+                    date = _dt.date.fromisoformat(str(meta[field]))
+                    if str(date) != str(meta[field]) or date > _dt.date.today():
+                        raise ValueError
+                except (ValueError, TypeError):
+                    errs.append(f'{name}: {field} needs a non-future ISO date')
+                if not URL.match(str(meta.get(source, ''))):
+                    errs.append(f'{name}: {field} needs a source URL')
+        for field in ('types', 'subtopics'):
+            values = meta.get(field, [])
+            if not isinstance(values, list) or len(values) != len(set(values)):
+                errs.append(f'{name}: {field} needs a list without duplicates')
+                continue
+            if any(v not in d['taxonomy'][field] for v in values):
+                errs.append(f'{name}: unknown {field} value')
+            if values and (not meta.get('classification_evidence') or not URL.match(str(meta.get('classification_source', '')))):
+                errs.append(f'{name}: classification needs source evidence')
+        for dataset in meta.get('datasets', []):
+            if dataset not in dataset_names:
+                errs.append(f'{name}: unknown dataset {dataset}')
+        if meta.get('datasets') and (not meta.get('dataset_evidence') or not URL.match(str(meta.get('dataset_source', '')))):
+            errs.append(f'{name}: dataset associations need source evidence')
+        if meta.get('bibtex') and (not URL.match(str(meta.get('bibtex_source', ''))) or not re.search(r'@\w+\s*\{', meta['bibtex']) or not re.search(r'author\s*=|editor\s*=',meta['bibtex'],re.I)):
+            errs.append(f'{name}: citation needs source and author/editor metadata')
     for i, ds in enumerate(d['datasets']):
         for k in ('name', 'year', 'url', 'use'):
             if not ds.get(k):
@@ -159,3 +207,20 @@ def all_metrics(d):
     for c in d['categories']:
         for p in d['metrics'][c['id']]:
             yield c, p
+
+
+def paper_id(p):
+    slug = re.sub(r'[^a-z0-9]+', '-', p['name'].lower()).strip('-')
+    return 'paper-' + (slug or hashlib.sha1(p['name'].encode()).hexdigest()[:12])
+
+
+def publication_key(url):
+    parsed = urlsplit(url)
+    host = parsed.netloc.lower().removeprefix('www.')
+    path = unquote(parsed.path).rstrip('/')
+    if host in ('arxiv.org', 'export.arxiv.org'):
+        path = re.sub(r'^/(abs|pdf)/', '', path)
+        return 'arxiv:' + re.sub(r'v\d+$', '', path.removesuffix('.pdf'))
+    if host in ('doi.org', 'dx.doi.org'):
+        return 'doi:' + path.lstrip('/').lower()
+    return host + path

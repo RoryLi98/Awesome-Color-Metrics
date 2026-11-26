@@ -1,3 +1,21 @@
+- name: RSPD
+  title: 'Rethinking Perceptual Similarity for Remote Sensing: Multi-Layer Attention Scoring and Human Preference
+    Benchmarking'
+  venue: WACV
+  year: 2027
+  paper: https://arxiv.org/abs/2611.21816
+  status: code
+  tldr: To evaluate generated remote-sensing imagery, averages seven calibrated RemoteCLIP attention-layer distances
+    and compares them against reference-conditioned human preferences across generation tasks. Its ordered misregistration
+    benchmark tests fidelity; the score is not a calibrated photographic color difference.
+  code: https://github.com/pubgeo/rspd
+  framework: PyTorch
+  align: pixel
+  color: partial
+  output: score
+  note: Requires corresponding RGB views; no geographic registration or automatic tiling. Benchmark images are not
+    released yet; the repository provides code, frozen labels and evaluation metadata. WACV 2027 acceptance is stated
+    by the authors.
 # friqa: one entry per metric; see CONTRIBUTING.md for the schema
 - name: EDOKS
   title: A new image similarity metric for a perceptual and transparent geometric and chromatic assessment

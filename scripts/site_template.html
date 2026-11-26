@@ -23,25 +23,48 @@
 <header class="topbar"><button class="menu-button" id="menuButton" aria-controls="sidebar" aria-expanded="false">☰ &nbsp; __menu__</button><div class="trail">__breadcrumb__ <span>/</span> Color Metrics</div><div class="top-links"><a href="#about">__about__</a><a href="__REPO__" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="language" id="languageLink" href="__ALT__">__language__</a></div></header>
 <main class="content">
 <section class="hero" aria-labelledby="hero-title"><div><div class="eyebrow">__eyebrow__</div><h1 id="hero-title">__hero1__ <em>__hero2__</em></h1><p>__intro__</p></div><a class="text-link" href="__GUIDE__">__readGuide__</a></section>
-<div class="metrics" aria-label="__library__"><div class="metric"><strong>__NP__</strong><span>__entries__</span></div><div class="metric"><strong>__NCODE__</strong><span>__code__</span></div><div class="metric"><strong>__NT__</strong><span>__tolerant__</span></div><div class="metric"><strong>__ND__</strong><span>__datasets__</span></div></div>
+<div class="metrics" aria-label="__library__"><div class="metric"><strong>__NP__</strong><span>__papers__</span></div><div class="metric"><strong>__NCODE__</strong><span>__code__</span></div><div class="metric"><strong>__NT__</strong><span>__tolerant__</span></div><div class="metric"><strong>__ND__</strong><span>__datasets__</span></div></div>
 <noscript><div class="noscript">__noscript__ <a href="__README__">README ↗</a></div></noscript>
-<section id="library" aria-labelledby="library-title">
-<div class="library-heading"><div><h2 id="library-title">__library__</h2><p>__libraryDesc__</p></div><span class="index-label">INDEX / __NP__</span></div>
-<div class="tabs" role="group" aria-label="__resources__"><button class="tab" data-view="papers" aria-pressed="true">__papersTab__ <span>__NP__</span></button><button class="tab" data-view="datasets" aria-pressed="false">__datasetsTab__ <span>__ND__</span></button><button class="tab" data-view="tools" aria-pressed="false">__toolsTab__</button><button class="tab" data-view="learn" aria-pressed="false">__learnTab__</button></div>
+<section id="library" aria-labelledby="library-title"><div class="library-heading"><div><h2 id="library-title">__library__</h2><p>__libraryDesc__</p></div><span class="index-label">__index__ / __NP__</span></div>
+<div class="tabs" role="group" aria-label="__resources__"><button class="tab" data-view="papers" aria-pressed="true">__tabPapers__ <span>__NP__</span></button><button class="tab" data-view="datasets" aria-pressed="false">__tabDatasets__ <span>__ND__</span></button><button class="tab" data-view="tools" aria-pressed="false">__tabTools__</button><button class="tab" data-view="learn" aria-pressed="false">__tabLearn__</button></div>
 <div class="search-toolbar"><div class="search-wrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="__search__" aria-label="__searchLabel__" autocomplete="off"><kbd aria-hidden="true">/</kbd></div><div id="activeFilters" class="active-filters" role="group" aria-label="__active__" hidden></div></div>
-<div id="paperFilters"><div class="filter-row">
-<details id="venueFilter" class="venue-filter"><summary id="venueSummary">__venues__</summary><div class="venue-panel"><div class="venue-actions"><button type="button" id="venuePreset">__vision__</button><button type="button" class="inline-button" id="venueClear">__clear__</button></div><p class="venue-help">__venueHelp__</p><div id="venueOptions" class="venue-options" role="group" aria-label="__venues__"></div></div></details>
-<label><span class="sr-only">__alignment__</span><select id="alignment"><option value="all">__alignment__</option></select></label>
-<label><span class="sr-only">__color__</span><select id="color"><option value="all">__color__</option></select></label>
-<label><span class="sr-only">__status__</span><select id="status"><option value="all">__status__</option><option value="runnable">__runnable__</option><option value="spec">__standard__</option><option value="unreleased">__unreleased__</option></select></label>
-<label class="sort"><span class="sr-only">__newest__</span><select id="sort"><option value="newest">__newest__</option><option value="ready">__ready__</option><option value="az">__az__</option></select></label><button type="button" id="reset" class="reset">__reset__ ↺</button>
-</div><details class="advanced-filters" id="advancedFilters"><summary>__advanced__</summary><div class="filter-row"><label><span class="sr-only">__year__</span><select id="year"><option value="all">__year__</option></select></label><label><span class="sr-only">__output__</span><select id="output"><option value="all">__output__</option></select></label><label><span class="sr-only">__package__</span><select id="package"><option value="all">__package__</option></select></label></div><div class="label-guide" id="labelGuide"></div></details></div>
-<div class="results-heading"><h3 id="resultTitle">__all__</h3><p id="resultCount" role="status" aria-live="polite"></p></div><p id="categoryDescription" class="category-description" hidden></p><div id="results"></div><button type="button" id="showMore" class="show-more" hidden>__more__ ↓</button>
-</section>
+<div id="paperFilters">
+  <div class="quick-views" role="group" aria-label="__sort__">
+    <button type="button" data-order="newest" aria-pressed="true">__newest__</button>
+    <button type="button" data-order="added" aria-pressed="false">__recentAdded__</button>
+    <button type="button" data-order="updated" aria-pressed="false">__recentResources__</button>
+    <button type="button" id="savedOnly" aria-pressed="false">__savedList__ <span id="savedCount">0</span></button>
+  </div>
+  <div class="filter-row primary-filters">
+    <label><span class="sr-only">__browseTask__</span><select id="task"><option value="all">__anyTask__</option></select></label>
+    <label><span class="sr-only">__alignment__</span><select id="alignment"><option value="all">__alignment__</option></select></label>
+    <label><span class="sr-only">__color__</span><select id="color"><option value="all">__color__</option></select></label>
+    <label><span class="sr-only">__availability__</span><select id="status"><option value="all">__anyStatus__</option><option value="runnable">__runnable__</option><option value="spec">__standard__</option><option value="unreleased">__unreleased__</option></select></label>
+    <label class="sort"><span class="sr-only">__sort__</span><select id="sort"><option value="newest">__newest__</option><option value="added">__recentAdded__</option><option value="updated">__recentResources__</option><option value="ready">__ready__</option><option value="az">__az__</option></select></label>
+    <button id="reset" class="reset">__reset__ ↺</button>
+  </div>
+  <details class="advanced-filters" id="advancedFilters"><summary>__advanced__</summary>
+    <div class="filter-row">
+      <details id="venueFilter" class="venue-filter"><summary id="venueSummary">__allVenues__</summary><div class="venue-panel"><div class="venue-actions"><button type="button" data-venue-preset="vision">__venuePreset__</button><button type="button" class="inline-button" data-venue-clear>__clearVenues__</button></div><p class="venue-help">__venueHelp__</p><div id="venueOptions" role="group" aria-label="__venue__"></div></div></details>
+      <label><span class="sr-only">__type__</span><select id="type"><option value="all">__anyType__</option></select></label>
+      <label><span class="sr-only">__subtopic__</span><select id="subtopic"><option value="all">__anySubtopic__</option></select></label>
+      <label><span class="sr-only">__datasetFilter__</span><select id="dataset"><option value="all">__anyDataset__</option></select></label>
+    </div>
+    <div class="filter-row"><label><span class="sr-only">__year__</span><select id="year"><option value="all">__year__</option></select></label><label><span class="sr-only">__output__</span><select id="output"><option value="all">__output__</option></select></label><label><span class="sr-only">__package__</span><select id="package"><option value="all">__package__</option></select></label></div>
+    <div class="label-guide" id="labelGuide"></div>
+    <p class="filter-help" id="facetCoverage"></p><p class="filter-help">__coverageHelp__ __facetHelp__</p>
+  </details>
+  <p id="filterNotice" class="filter-notice"></p>
+</div>
+<div class="results-heading"><div><h3 id="resultTitle">__all__</h3><p id="resultCount" role="status" aria-live="polite"></p></div><div class="result-actions"><div class="density-control" role="group" aria-label="__displayMode__"><button type="button" data-density="compact" aria-pressed="true">__compact__</button><button type="button" data-density="reading" aria-pressed="false">__reading__</button></div><button type="button" class="inline-button" id="exportBib">__exportBib__</button></div></div>
+<p id="listHelp" class="filter-help" hidden>__localList__ __exportNote__</p>
+<div id="categoryDescription" class="category-description" hidden><p id="categoryIntro"></p><details><summary>__classification__</summary><p id="categoryRules"></p><a href="__TAXONOMY_LOG__">__taxonomyLog__ ↗</a></details></div><div id="results"></div><button id="showMore" class="show-more" hidden>__more__ ↓</button></section>
 <section class="research-section" aria-labelledby="threads-title"><div class="section-heading"><h2 id="threads-title">__threads__</h2><p>__threadsDesc__</p></div><div class="trend-grid" id="trends"></div></section>
-<section class="about" id="about"><div><h2>__about__</h2><p>__aboutText__</p><p>__coverage__</p></div><div><div class="dates">__updated__: __UPDATED__<br>__checked__: __CHECKED__</div><p>__audit__</p><p><a href="__LOG__">__updateLog__ ↗</a></p></div></section>
+<section class="about" id="about"><div><h2>__about__</h2><p>__aboutText__</p><p>__coverage__</p><p><a href="__BROWSING_LOG__">__browserRevision__ ↗</a></p></div><div><div class="dates">__updated__: __UPDATED__<br>__checked__: __CHECKED__</div><p>__audit__</p><p><a href="__LOG__">__updateLog__ ↗</a></p></div></section>
 <footer class="footer"><div><b>Awesome Color Metrics</b> &nbsp; / &nbsp; __footer__</div><div><a href="__REPO__">GitHub ↗</a><a href="__CONTRIBUTE__">__contribute__ ↗</a><span>CC0 1.0</span></div></footer>
 </main></div>
+<div id="actionStatus" class="action-status" role="status" aria-live="polite"></div>
+<dialog id="copyDialog" aria-labelledby="copyTitle"><form method="dialog"><button class="dialog-close" aria-label="__close__">×</button></form><h2 id="copyTitle"></h2><p>__copyHelp__</p><textarea id="copyText" readonly aria-labelledby="copyTitle"></textarea><button type="button" id="copyAgain">__copy__</button></dialog>
 <script id="library-data" type="application/json">__DATA__</script>
 <script>const UI=__UI__;const ALT_FILE='__ALT__';</script>
 <script>__SCRIPT__</script>

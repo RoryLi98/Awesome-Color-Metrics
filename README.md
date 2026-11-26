@@ -6,7 +6,7 @@
 
 **Metrics for color and contrast differences between images, sorted by whether they need a pixel-aligned reference, with links to code and toolbox implementations.**
 
-[![metrics](https://img.shields.io/badge/metrics-164-blue)](#metrics) [![with code](https://img.shields.io/badge/with%20code-91-0a7bbb)](CODE.md) [![misalignment-tolerant](https://img.shields.io/badge/misalignment--tolerant-58-2ea44f)](#find-a-metric-by-alignment) [![links checked](https://img.shields.io/badge/links%20checked-2026--10--11-lightgrey)](#about-this-list) [![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+[![metrics](https://img.shields.io/badge/metrics-167-blue)](#metrics) [![with code](https://img.shields.io/badge/with%20code-93-0a7bbb)](CODE.md) [![misalignment-tolerant](https://img.shields.io/badge/misalignment--tolerant-58-2ea44f)](#find-a-metric-by-alignment) [![links checked](https://img.shields.io/badge/links%20checked-2026--10--11-lightgrey)](#about-this-list) [![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 
 **[English](README.md) · [简体中文](README.zh-CN.md) · [Interactive page](https://ruilin.li/Awesome-Color-Metrics/) · [Code index](CODE.md) · [Color Metrics 101](guide/color-metrics-101.md) · [Contributing](CONTRIBUTING.md)**
 
@@ -14,9 +14,9 @@
 
 A curated list of metrics that measure color and contrast differences between two images: color-difference formulas and uniform color spaces, spatial and visibility-based color difference, color-aware quality indices, contrast and tone metrics, learned color-difference measures for photographs, distribution-based and misalignment-robust metrics, white-balance error and test-chart standards. It is organized around one practical question: **does the metric need the reference and the test image to be pixel-aligned?** For every entry the list records how it handles misalignment, whether it actually sees color, what it outputs, and where to get code.
 
-It currently holds **164 entries**, of which **91 have runnable code** (official, toolbox or third-party) and **58 tolerate misalignment** by design, plus 15 datasets. The [interactive page](https://ruilin.li/Awesome-Color-Metrics/) has the same data with search and filters by alignment, color sensitivity and code availability.
+It currently holds **167 entries**, of which **93 have runnable code** (official, toolbox or third-party) and **58 tolerate misalignment** by design, plus 16 datasets. The [interactive page](https://ruilin.li/Awesome-Color-Metrics/) has the same data with search and filters by alignment, color sensitivity and code availability.
 
-**Literature update: 2026-11-06.** The full paper/code link audit date remains 2026-10-11; see [sources and update notes](guide/literature-update-2026-11-06.md) for additions, summary revisions and label corrections.
+**Literature update: 2026-11-26.** The full paper/code link audit date remains 2026-10-11; see [sources and update notes](guide/literature-update-2026-11-26.md) for additions, summary revisions and label corrections.
 
 **Reading the tables.** Inside each section, entries are grouped by what they need from the image pair. Within a group, entries with code come first, then newest first.
 
@@ -45,7 +45,7 @@ Under the color label is the output type (score, map, components, parameters or 
 - [Metrics](#metrics)
   - [Color-Difference Formulas & Uniform Color Spaces](#color-difference-formulas--uniform-color-spaces) (23 entries)
   - [Spatial & Visibility-Based Color Difference](#spatial--visibility-based-color-difference) (11 entries)
-  - [Color-Aware Full-Reference IQA](#color-aware-full-reference-iqa) (11 entries)
+  - [Color-Aware Full-Reference IQA](#color-aware-full-reference-iqa) (12 entries)
   - [Contrast, Tone & Dynamic Range](#contrast-tone--dynamic-range) (10 entries, 2 misalignment-tolerant)
   - [Perceptual Color Difference of Photographs](#perceptual-color-difference-of-photographs) (11 entries, 7 misalignment-tolerant)
   - [Global Statistics & Color Histograms](#global-statistics--color-histograms) (10 entries, 10 misalignment-tolerant)
@@ -54,7 +54,7 @@ Under the color label is the output type (score, map, components, parameters or 
   - [Evaluation Protocols for Misaligned Ground Truth](#evaluation-protocols-for-misaligned-ground-truth) (16 entries, 3 misalignment-tolerant)
   - [White Balance & Illuminant Error](#white-balance--illuminant-error) (5 entries, 5 misalignment-tolerant)
   - [Test Charts & Camera Standards](#test-charts--camera-standards) (17 entries)
-  - [Benchmarks, Psychophysics & Surveys](#benchmarks-psychophysics--surveys) (17 papers)
+  - [Benchmarks, Psychophysics & Surveys](#benchmarks-psychophysics--surveys) (19 papers)
 - [Datasets](#datasets)
 - [Tools & Libraries](#tools--libraries)
 - [Learning Resources](#learning-resources)
@@ -98,7 +98,7 @@ Number of entries per section and alignment requirement. Tolerant classes are th
 |:--|--:|--:|--:|--:|--:|--:|
 | [ΔE formulas](#color-difference-formulas--uniform-color-spaces) | · | · | · | · | [23](#color-difference-formulas--uniform-color-spaces) | 23 |
 | [Spatial ΔE / VDP](#spatial--visibility-based-color-difference) | [11](#spatial--visibility-based-color-difference) | · | · | · | · | 11 |
-| [Color FR-IQA](#color-aware-full-reference-iqa) | [11](#color-aware-full-reference-iqa) | · | · | · | · | 11 |
+| [Color FR-IQA](#color-aware-full-reference-iqa) | [12](#color-aware-full-reference-iqa) | · | · | · | · | 12 |
 | [Contrast / tone](#contrast-tone--dynamic-range) | [7](#contrast-tone--dynamic-range) | · | [2](#contrast-tone--dynamic-range) | · | [1](#contrast-tone--dynamic-range) | 10 |
 | [Photo color difference](#perceptual-color-difference-of-photographs) | [4](#perceptual-color-difference-of-photographs) | [5](#perceptual-color-difference-of-photographs) | [2](#perceptual-color-difference-of-photographs) | · | · | 11 |
 | [Histograms / statistics](#global-statistics--color-histograms) | · | [1](#global-statistics--color-histograms) | [9](#global-statistics--color-histograms) | · | · | 10 |
@@ -107,7 +107,7 @@ Number of entries per section and alignment requirement. Tolerant classes are th
 | [Protocols](#evaluation-protocols-for-misaligned-ground-truth) | [13](#evaluation-protocols-for-misaligned-ground-truth) | [2](#evaluation-protocols-for-misaligned-ground-truth) | [1](#evaluation-protocols-for-misaligned-ground-truth) | · | · | 16 |
 | [WB error](#white-balance--illuminant-error) | · | · | [5](#white-balance--illuminant-error) | · | · | 5 |
 | [Charts / standards](#test-charts--camera-standards) | [2](#test-charts--camera-standards) | · | · | [15](#test-charts--camera-standards) | · | 17 |
-| **All** | **50** | **16** | **42** | **15** | **24** | **147** |
+| **All** | **51** | **16** | **42** | **15** | **24** | **148** |
 
 ## Research Threads
 
@@ -182,10 +182,11 @@ Per-pixel color difference after modeling human spatial vision: contrast-sensiti
 
 Quality indices that combine color, contrast and structure on aligned image pairs, from FSIMc and VSI to LPIPS and EDOKS. Some expose separate color and texture evidence; an aggregate quality score alone does not identify which attribute changed.
 
-**Needs pixel alignment (11)**
+**Needs pixel alignment (12)**
 
 | Metric | Venue | Color | Code |
 |:--|:--|:--|:--|
+| **[RSPD](https://arxiv.org/abs/2611.21816)**<br>Rethinking Perceptual Similarity for Remote Sensing: Multi-Layer Attention Scoring and Human Preference Benchmarking<br><sub>To evaluate generated remote-sensing imagery, averages seven calibrated RemoteCLIP attention-layer distances and compares them against reference-conditioned human preferences across generation tasks. Its ordered misregistration benchmark tests fidelity; the score is not a calibrated photographic color difference. <i>Note: Requires corresponding RGB views; no geographic registration or automatic tiling. Benchmark images are not released yet; the repository provides code, frozen labels and evaluation metadata. WACV 2027 acceptance is stated by the authors.</i></sub> | WACV 2027 | partial<br><sub>score</sub> | [GitHub](https://github.com/pubgeo/rspd)<br><sub>PyTorch</sub> |
 | **[EDOKS](https://doi.org/10.1007/s44163-026-02424-4)**<br>A new image similarity metric for a perceptual and transparent geometric and chromatic assessment<br><sub>To separate texture and color errors, combines Earth Mover's Distance between clustered Gabor-energy signatures with mean per-pixel Oklab distance; returns a similarity score and separate evidence maps, evaluated on BAPPS judgments. <i>Note: The texture term compares distributions, but the Oklab term still needs pixel correspondence. Published October 2026; arXiv:2601.19680.</i></sub> | Discover Artif Intell 2026 | chromatic<br><sub>components</sub> | [GitHub](https://github.com/antdimarino/EDOKS)<br><sub>Python / C</sub> |
 | **[LPIPS](https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.html)**<br>The Unreasonable Effectiveness of Deep Features as a Perceptual Metric<br><sub>Weighted L2 distance between normalized deep features at the same spatial positions, calibrated on human 2AFC judgments (BAPPS). <i>Note: Position-wise comparison makes it sensitive to shifts; see ST-LPIPS and E-LPIPS in the deep section.</i></sub> | CVPR 2018 | partial<br><sub>map</sub> | [GitHub](https://github.com/richzhang/PerceptualSimilarity)<br><sub>PyTorch</sub><br><sub>[pip · `lpips`](https://pypi.org/project/lpips/)<br>[pyiqa · `lpips`](https://github.com/chaofengc/IQA-PyTorch)</sub> |
 | **[PieAPP](https://openaccess.thecvf.com/content_cvpr_2018/html/Prashnani_PieAPP_Perceptual_Image-Error_CVPR_2018_paper.html)**<br>PieAPP: Perceptual Image-Error Assessment through Pairwise Preference<br><sub>Learns a patch-wise perceptual error from pairwise preference probabilities and pools it with learned weights.</sub> | CVPR 2018 | partial<br><sub>score</sub> | [GitHub](https://github.com/prashnani/PerceptualImageError)<br><sub>TensorFlow / PyTorch</sub><br><sub>[pyiqa · `pieapp`](https://github.com/chaofengc/IQA-PyTorch)<br>[piq · `PieAPP`](https://github.com/photosynthesis-team/piq)</sub> |
@@ -451,12 +452,14 @@ Evaluations of the metrics themselves: psychophysical tests of color-difference 
 
 | Paper | Venue | Code |
 |:--|:--|:--|
+| **[Acousto-optic colorimeter validation](https://arxiv.org/abs/2611.09144)**<br>An acousto-optic colorimeter for color psychophysics<br><sub>To extend color-difference experiments beyond fixed display primaries, validates a programmable four-band acousto-optic stimulus generator and compares primary-selection criteria. Instrument measurements and individual-observer simulations quantify reproduction accuracy and observer disagreement; this is an experimental measurement study, not a whole-image difference score. <i>Note: The public code models the instrument and analyses released measurements; it does not operate the physical hardware. Published accuracy depends on calibration, stimulus centers and observer selection.</i></sub> | arXiv 2026 | [GitHub](https://github.com/createcolor/aoc-color-psychophysics)<br><sub>Python</sub> |
 | **[STRESS](https://doi.org/10.1364/JOSAA.24.001823)**<br>Measurement of the relationship between perceived and computed color differences<br><sub>The STRESS index (0 is perfect) for testing a color-difference formula against visual data, with a statistical test for whether two formulas differ significantly.</sub> | JOSA A 2007 | <sub>[colour · `index_stress`](https://github.com/colour-science/colour)</sub> |
 | **[ISO 20462-3 quality ruler](https://www.iso.org/standard/54617.html)**<br>ISO 20462-3:2012 Photography — Psychophysical experimental methods for estimating image quality — Part 3: Quality ruler method<br><sub>Observers place a test image against a calibrated series of ruler images, giving scores on the Standard Quality Scale (SQS), whose unit is one just-noticeable difference; parts 1 and 2 cover the overview and the triplet comparison method. <i>Note: The JND scale of IEEE 1858 CPIQ is calibrated with this kind of experiment.</i></sub> | ISO 2012 | standard |
 | **[Color-difference model evaluation review](https://arxiv.org/abs/2601.13402)**<br>Review of Measures Used for Evaluating Color Difference Models<br><sub>To compare predicted and measured discrimination ellipsoids without arbitrary directional sampling, integrates model-evaluation measures over complete ellipsoids; analyzes coordinate invariance, scale optimization and differences between STRESS, gamma-based and geometric measures. <i>Note: Evaluates local color-discrimination models; this is not a new image-pair metric.</i></sub> | arXiv 2026 | — |
 | **[Empirical 3D color metric field](https://doi.org/10.1167/jov.26.9.3)**<br>An empirical three-dimensional metric field for color space<br><sub>To map local discrimination across three-dimensional sRGB space, measures eight observers at 35 reference colors along seven orientations, fits minimum-volume ellipsoids and interpolates their positive-definite matrices; compares local anisotropy with CIEDE2000. <i>Note: Threshold discrimination under the study's viewing conditions, rather than suprathreshold photographic color difference.</i></sub> | J Vision 2026 | — |
 | **[Hue non-uniformity perception](https://doi.org/10.17289/jkscs.40.3.2026.08.81)**<br>A study on hue non-uniformity perception in the display – comparing perceptual data and color difference models<br><sub>2AFC experiment on display color non-uniformity; perception depends on the spatial pattern of the differences, not only their mean, and neither CIEDE2000 nor a CSF-filtered variant predicts it fully.</sub> | J Korea Soc Color Stud 2026 | — |
 | **[Low-level vision tests of metrics](https://doi.org/10.1109/qomex69967.2026.11618380)**<br>Evaluating quality metrics through the lenses of psychophysical measurements of low-level vision<br><sub>Tests 34 metrics against contrast-sensitivity, masking and matching data; CIEDE2000 and HyAB are far more sensitive to achromatic than to chromatic contrast, while S-CIELAB, FLIP, MS-SWD and ΔE ITP behave the opposite way. <i>Note: arXiv:2503.16264.</i></sub> | QoMEX 2026 | — |
+| **[Skin-tone cast diagnostic protocol](https://arxiv.org/abs/2611.22106)**<br>Diagnosing and Correcting Skin-Tone Color Casts in Ultra-Lightweight Photo Retouching Networks<br><sub>To expose skin casts hidden by whole-frame PSNR/SSIM, uses a ground-truth-anchored, white-balance-free protocol and skin-region signed color diagnostics. An asymmetric green-excess loss reduces green casts but can overcorrect neutral skin; signed bias reduction is distinct from total color fidelity. <i>Note: The correction targets signed green–magenta bias, not total skin-color fidelity; report regional CIEDE2000 and neutral-input overcorrection alongside whole-frame scores. No public implementation was verified.</i></sub> | ACCV 2026 | — |
 | **[Texture-dependent color tolerances](https://doi.org/10.1364/JOSAA.588315)**<br>Effect of texture on suprathreshold color-difference tolerances: dataset of visual tolerances<br><sub>To test whether uniform-patch color tolerances transfer to textured stimuli, combines ten textures with 11 color centers and 18 directions; 26 observers match differences to a 2.1 ΔE\*ab anchor, showing texture-dependent lightness, chroma and hue tolerances. <i>Note: A psychophysical dataset study; no downloadable implementation or standalone data release was confirmed in this update.</i></sub> | JOSA A 2026 | — |
 | **[Uniformity error for color spaces](https://doi.org/10.2352/ei.2026.38.10.hvei-237)**<br>A perceptual uniformity error metric for standard and high dynamic range colour spaces<br><sub>An error metric for how perceptually uniform a standard or HDR color space is.</sub> | IS&T EI 2026 | — |
 | **[VLM psychophysics](https://arxiv.org/abs/2603.24578)**<br>Evaluating vision-language models for image quality assessment using psychophysical data<br><sub>Controlled paired comparisons of contrast, colorfulness and preference show that VLM agreement with observers varies by attribute and that high self-consistency does not imply perceptual accuracy.</sub> | CIC 2026 | — |
@@ -489,6 +492,7 @@ Evaluations of the metrics themselves: psychophysical tests of color-difference 
 | **NIGHTS**<br><sub>DreamSim</sub> | 2023 | Synthetic image triplets with human similarity votes | 20k triplets (58 GB) | Training and testing embedding-based similarity | [link](https://github.com/ssundaram21/dreamsim) |
 | **PIPAL**<br><sub>Gu et al.</sub> | 2020 | Outputs of traditional and GAN-based restoration with human ratings; GAN outputs often contain small misalignments | 250 references, ~29k distorted images | Metrics that tolerate texture and small geometric differences (MIPM, DISTS-style metrics) | [link](https://github.com/HaomingCai/PIPAL-dataset) |
 | **ColorChecker reference data**<br><sub>BabelColor</sub> | 2014 | L\*a\*b\* and average spectra of the 24 patches, for charts made before and after November 2014 | Text / CGATS files | Reference values for ColorChecker ΔE | [link](https://www.babelcolor.com/colorchecker-2.htm) |
+| **AOC colorimeter validation data**<br><sub>Acousto-optic colorimeter validation</sub> | 2026 | Programmable acousto-optic colorimeter and reference-display calibration, spectra and repeated xyY color-pair measurements | Five CIE color centers; 14 measurement blocks over 54 hours for the AOC validation | Reproducing stimulus accuracy and observer-dependent color-difference experiments; measurement data and device model, not a photographic difference benchmark | [link](https://github.com/createcolor/aoc-color-psychophysics#data) |
 | **RetargetMe**<br><sub>Rubinstein et al.</sub> | 2010 | Images retargeted by several methods with user-study rankings | — | Metrics for references with very different geometry (DeepSSIM, BDS, EMD) | [link](https://people.csail.mit.edu/mrub/retargetme/) |
 
 ## Tools & Libraries
@@ -563,7 +567,7 @@ Contributions are welcome: a missing metric, a new implementation, a correction 
 
 **How links and labels were checked.** Paper links were resolved through Crossref, arXiv or the publisher on 2026-10-11; repository READMEs were read to confirm official code and package names. Alignment labels follow what each paper claims or what its mechanism implies; *Tolerates small shifts* means sub-pixel to a few pixels, not arbitrary viewpoints. Color labels marked *partial* mean the method is not validated as a dedicated color-difference measure. Please open an issue when a label is wrong or a link breaks.
 
-**Latest literature refresh.** The [update notes](guide/literature-update-2026-11-06.md) document the sources checked on 2026-11-06. A literature refresh verifies the changed entries and does not imply that every older paper, package or download link was rechecked.
+**Latest literature refresh.** The [update notes](guide/literature-update-2026-11-26.md) document the sources checked on 2026-11-26. A literature refresh verifies the changed entries and does not imply that every older paper, package or download link was rechecked.
 
 **Known gaps.** Not a systematic review: IEEE Xplore and ACM DL were not searched exhaustively, and preprints that neither appear on arXiv nor cite the papers above may be missing. Out of scope: no-reference quality models without a color component, color constancy algorithms themselves (see Related Lists), colorization and color-transfer methods, and video-only temporal metrics.
 

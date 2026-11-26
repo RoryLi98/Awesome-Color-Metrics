@@ -1,0 +1,2177 @@
+# Source-backed chronology, citations and independent editorial annotations.
+ColorChecker ΔE:
+  types:
+  - protocol
+  classification_source: https://www.babelcolor.com/colorchecker-2.htm
+  classification_evidence: Mean and maximum ΔE00 over the 24 patches, plus ΔC00 (no lightness), saturation ratio
+    and gray-patch white-balance error; patch centers only.
+  subtopics:
+  - chart-measurement
+  datasets:
+  - ColorChecker reference data
+  dataset_source: https://www.babelcolor.com/colorchecker-2.htm
+  dataset_evidence: 'Explicit association with ColorChecker reference data: author resource release, benchmark or
+    cited evaluation; see the metric and dataset source descriptions.'
+ISO 17321-1:
+  types:
+  - standard
+  classification_source: https://www.iso.org/standard/56537.html
+  classification_evidence: Stimuli, measurements and procedures for characterizing a camera's color response, i.e.
+    fitting the camera-RGB-to-XYZ transform from targets.
+  subtopics:
+  - chart-measurement
+Root-polynomial color correction:
+  bibtex: "@misc{doi101109tip20152405336,\n  title={Color Correction Using Root-Polynomial Regression},\n  author={Graham\
+    \ D. Finlayson and Michal Mackiewicz and Anya Hurlbert},\n  year={2015},\n  doi={10.1109/tip.2015.2405336},\n\
+    \  url={https://doi.org/10.1109/tip.2015.2405336}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2015.2405336
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1109/TIP.2015.2405336
+  classification_evidence: Polynomial camera-to-XYZ regression on k-th roots of RGB products, which keeps the fit
+    invariant to exposure scaling.
+  subtopics:
+  - chart-measurement
+ISO 14524 OECF:
+  types:
+  - standard
+  classification_source: https://www.iso.org/standard/43527.html
+  classification_evidence: Measures the tone curve (opto-electronic conversion function) from a gray-scale chart,
+    i.e. the camera's contrast transfer from scene luminance to output values.
+  subtopics:
+  - chart-measurement
+ISO 15739 noise:
+  types:
+  - standard
+  classification_source: https://www.iso.org/standard/82233.html
+  classification_evidence: Signal-to-noise ratio, visual noise (opponent space with per-channel CSF weighting) and
+    noise-limited dynamic range from uniform patches.
+  subtopics:
+  - chart-measurement
+Visual noise metric:
+  first_published: '2011-01-23'
+  date_source: https://api.crossref.org/works/10.1117/12.871633
+  bibtex: "@misc{doi10111712871633,\n  title={Development of a perceptually calibrated objective metric of noise},\n\
+    \  author={Brian W. Keelan and Elaine W. Jin and Sergey Prokushkin},\n  year={2011},\n  doi={10.1117/12.871633},\n\
+    \  url={https://doi.org/10.1117/12.871633}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.871633
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1117/12.871633
+  classification_evidence: Objective noise metric calibrated in just-noticeable differences with a softcopy quality-ruler
+    experiment on simulated phone noise.
+  subtopics:
+  - chart-measurement
+CPIQ spatial metrics:
+  first_published: '2012-01-22'
+  date_source: https://api.crossref.org/works/10.1117/12.905752
+  bibtex: "@misc{doi10111712905752,\n  title={Development of the I3A CPIQ spatial metrics},\n  author={Donald Baxter\
+    \ and Frédéric Cao and Henrik Eliasson and Jonathan Phillips},\n  year={2012},\n  doi={10.1117/12.905752},\n\
+    \  url={https://doi.org/10.1117/12.905752}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.905752
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1117/12.905752
+  classification_evidence: How the CPIQ edge acutance, texture acutance and visual noise metrics were built from
+    opponent-space CSF weighting and display / print MTFs.
+  subtopics:
+  - chart-measurement
+IEEE 1858 CPIQ:
+  types:
+  - standard
+  classification_source: https://standards.ieee.org/ieee/1858/6931/
+  classification_evidence: Phone camera metrics (spatial frequency response, color uniformity, chroma level, lateral
+    chromatic displacement, distortion, texture blur, visual noise), each converted to JND of quality loss.
+  subtopics:
+  - chart-measurement
+ISO 17957 shading:
+  types:
+  - standard
+  classification_source: https://www.iso.org/standard/31974.html
+  classification_evidence: Luminance and color shading (non-uniformity across the field) measured on a uniform target.
+  subtopics:
+  - chart-measurement
+Mahalanobis color separation:
+  first_published: '2026-03-01'
+  date_source: https://api.crossref.org/works/10.2352/ei.2026.38.16.avm-112
+  bibtex: "@misc{doi102352ei20263816avm112,\n  title={Mahalanobis Distance as a Robust Color (Signal) Separation\
+    \ Metric},\n  author={Robin B. Jenkin},\n  year={2026},\n  doi={10.2352/ei.2026.38.16.avm-112},\n  url={https://doi.org/10.2352/ei.2026.38.16.avm-112}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.2352/ei.2026.38.16.avm-112
+  types:
+  - protocol
+  classification_source: https://doi.org/10.2352/ei.2026.38.16.avm-112
+  classification_evidence: Noise-referenced separability of two color patches using the pooled noise covariance;
+    invariant to white balance, CCM and other linear steps, unlike ΔE2000 or Δa*b*.
+  subtopics:
+  - chart-measurement
+ISO 12233 SFR:
+  types:
+  - standard
+  classification_source: https://www.iso.org/standard/88626.html
+  classification_evidence: Slanted-edge SFR (contrast transfer vs spatial frequency) with 4× oversampled edge profiles;
+    the edge position is fitted from the data, so ROI shifts do not matter.
+  subtopics:
+  - chart-measurement
+ISO/TS 19567-2 dead leaves:
+  types:
+  - standard
+  classification_source: https://www.iso.org/standard/70955.html
+  classification_evidence: Texture MTF from a dead-leaves (random occluding disks) chart, which exposes adaptive
+    noise reduction that a slanted edge misses.
+  subtopics:
+  - chart-measurement
+Dead leaves texture MTF:
+  first_published: '2010-01-17'
+  date_source: https://api.crossref.org/works/10.1117/12.838902
+  bibtex: "@misc{doi10111712838902,\n  title={Dead leaves model for measuring texture quality on a digital camera},\n\
+    \  author={Frédéric Cao and Frédéric Guichard and Hervé Hornung},\n  year={2010},\n  doi={10.1117/12.838902},\n\
+    \  url={https://doi.org/10.1117/12.838902}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.838902
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1117/12.838902
+  classification_evidence: Texture MTF as the square root of the ratio of output to chart power spectra on a scale-invariant
+    dead-leaves pattern; power spectra ignore phase, so position does not matter.
+  subtopics:
+  - chart-measurement
+Noise-corrected dead leaves:
+  first_published: '2010-01-17'
+  date_source: https://api.crossref.org/works/10.1117/12.838698
+  bibtex: "@misc{doi10111712838698,\n  title={Texture-based measurement of spatial frequency response using the\
+    \ dead leaves target: extensions, and application to real camera systems},\n  author={Jon McElvain and Scott\
+    \ P. Campbell and Jonathan Miller and Elaine W. Jin},\n  year={2010},\n  doi={10.1117/12.838698},\n  url={https://doi.org/10.1117/12.838698}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.838698
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1117/12.838698
+  classification_evidence: Subtracts the noise power measured on uniform patches from the output spectrum before
+    forming the texture MTF.
+  subtopics:
+  - chart-measurement
+Intrinsic dead leaves:
+  first_published: '2014-03-07'
+  date_source: https://api.crossref.org/works/10.1117/12.2039689
+  bibtex: "@misc{doi101117122039689,\n  title={Description of texture loss using the dead leaves target: current\
+    \ issues and a new intrinsic approach},\n  author={Leonie Kirk and Philip Herzer and Uwe Artmann and Dietmar\
+    \ Kunz},\n  year={2014},\n  doi={10.1117/12.2039689},\n  url={https://doi.org/10.1117/12.2039689}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.2039689
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1117/12.2039689
+  classification_evidence: Cross-spectrum between the captured image and the known chart pattern; robust to noise
+    and recovers phase, but the reference must be registered exactly.
+  subtopics:
+  - chart-measurement
+Dead leaves misregistration:
+  first_published: '2017-01-29'
+  date_source: https://api.crossref.org/works/10.2352/issn.2470-1173.2017.12.iqsp-257
+  bibtex: "@misc{doi102352issn24701173201712iqsp257,\n  title={The Effects of misregistration on the dead leaves\
+    \ crosscorrelation texture blur analysis},\n  author={Robert C Sumner and Ranga Burada and Noah Kram},\n  year={2017},\n\
+    \  doi={10.2352/issn.2470-1173.2017.12.iqsp-257},\n  url={https://doi.org/10.2352/issn.2470-1173.2017.12.iqsp-257}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.2352/issn.2470-1173.2017.12.iqsp-257
+  types:
+  - protocol
+  classification_source: https://doi.org/10.2352/issn.2470-1173.2017.12.iqsp-257
+  classification_evidence: Shows that misregistration as small as 0.15 px makes the real part of the cross-correlation
+    MTF fluctuate strongly, and recommends the magnitude of the transfer function instead.
+  subtopics:
+  - chart-measurement
+ISO 19084 chromatic displacement:
+  types:
+  - standard
+  classification_source: https://www.iso.org/standard/63894.html
+  classification_evidence: Defines chromatic displacement (the offset between color channels at the same edge, i.e.
+    lateral chromatic aberration) and the test patterns, conditions and procedures for measuring it from camera
+    output images.
+  subtopics:
+  - chart-measurement
+Peli band-limited contrast:
+  first_published: '1990-10-01'
+  date_source: https://api.crossref.org/works/10.1364/JOSAA.7.002032
+  bibtex: "@misc{doi101364josaa7002032,\n  title={Contrast in complex images},\n  author={Eli Peli},\n  year={1990},\n\
+    \  doi={10.1364/JOSAA.7.002032},\n  url={https://doi.org/10.1364/JOSAA.7.002032}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1364/JOSAA.7.002032
+  types:
+  - metric
+  classification_source: https://doi.org/10.1364/JOSAA.7.002032
+  classification_evidence: Local band-limited contrast per pixel and per octave band (band-pass image divided by
+    the low-pass image one octave below); also discusses RMS contrast.
+  subtopics:
+  - tone-contrast
+Perceived contrast:
+  first_published: '2013-11-04'
+  date_source: https://api.crossref.org/works/10.1167/13.13.3
+  bibtex: "@misc{doi10116713133,\n  title={Perceived contrast in complex images},\n  author={A. M. Haun and E. Peli},\n\
+    \  year={2013},\n  doi={10.1167/13.13.3},\n  url={https://doi.org/10.1167/13.13.3}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1167/13.13.3
+  types:
+  - metric
+  classification_source: https://doi.org/10.1167/13.13.3
+  classification_evidence: Classification-image study of which spatial frequencies drive perceived contrast of photos
+    (mainly 1–6 cycles/degree); a CSF alone is not enough, gain control toward low frequencies is needed.
+  subtopics:
+  - tone-contrast
+MS-SSIM:
+  bibtex: "@misc{doi101109acssc20031292216,\n  title={Multiscale structural similarity for image quality assessment},\n\
+    \  author={Z. Wang and E.P. Simoncelli and A.C. Bovik},\n  year={None},\n  doi={10.1109/ACSSC.2003.1292216},\n\
+    \  url={https://doi.org/10.1109/ACSSC.2003.1292216}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/ACSSC.2003.1292216
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/ACSSC.2003.1292216
+  classification_evidence: SSIM contrast and structure terms evaluated over a dyadic pyramid, luminance term only
+    at the coarsest scale, with psychophysically fitted scale weights.
+  subtopics:
+  - tone-contrast
+SSIM:
+  bibtex: "@misc{doi101109tip2003819861,\n  title={Image quality assessment: from error visibility to structural\
+    \ similarity},\n  author={Zhou Wang and A.C. Bovik and H.R. Sheikh and E.P. Simoncelli},\n  year={2004},\n \
+    \ doi={10.1109/TIP.2003.819861},\n  url={https://doi.org/10.1109/TIP.2003.819861}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/TIP.2003.819861
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2003.819861
+  classification_evidence: Local luminance, contrast and structure comparison. The contrast term c = 2σxσy/(σx²+σy²)
+    is symmetric and compressed, so it cannot tell a contrast increase from a decrease.
+  subtopics:
+  - tone-contrast
+DRIM:
+  bibtex: "@misc{doi10114513606121360668,\n  title={Dynamic range independent image quality assessment},\n  author={Tunç\
+    \ Ozan Aydin and Rafał Mantiuk and Karol Myszkowski and Hans-Peter Seidel},\n  year={2008},\n  doi={10.1145/1360612.1360668},\n\
+    \  url={https://doi.org/10.1145/1360612.1360668}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1145/1360612.1360668
+  types:
+  - metric
+  classification_source: https://doi.org/10.1145/1360612.1360668
+  classification_evidence: Reports three probability maps, loss of visible contrast, amplification of invisible
+    contrast and contrast reversal, between images of different dynamic range.
+  subtopics:
+  - tone-contrast
+TMQI:
+  bibtex: "@misc{doi101109tip20122221725,\n  title={Objective Quality Assessment of Tone-Mapped Images},\n  author={Hojatollah\
+    \ Yeganeh and Zhou Wang},\n  year={2013},\n  doi={10.1109/tip.2012.2221725},\n  url={https://doi.org/10.1109/tip.2012.2221725}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2012.2221725
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2012.2221725
+  classification_evidence: Multi-scale structural fidelity against the HDR reference plus a statistical naturalness
+    term for tone-mapped LDR images, computed on luminance only.
+  subtopics:
+  - tone-contrast
+  - hdr-wcg
+GMSD:
+  bibtex: "@misc{doi101109tip20132293423,\n  title={Gradient Magnitude Similarity Deviation: A Highly Efficient\
+    \ Perceptual Image Quality Index},\n  author={Wufeng Xue and Lei Zhang and Xuanqin Mou and Alan C. Bovik},\n\
+    \  year={2014},\n  doi={10.1109/tip.2013.2293423},\n  url={https://doi.org/10.1109/tip.2013.2293423}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2013.2293423
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2013.2293423
+  classification_evidence: Per-pixel similarity of Prewitt gradient magnitudes on luminance, pooled by its standard
+    deviation into one score.
+  subtopics:
+  - tone-contrast
+TMQI-II:
+  bibtex: "@misc{doi101109tip20152436340,\n  title={High Dynamic Range Image Compression by Optimizing Tone Mapped\
+    \ Image Quality Index},\n  author={Kede Ma and Hojatollah Yeganeh and Kai Zeng and Zhou Wang},\n  year={2015},\n\
+    \  doi={10.1109/TIP.2015.2436340},\n  url={https://doi.org/10.1109/TIP.2015.2436340}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/TIP.2015.2436340
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2015.2436340
+  classification_evidence: Revises the structural-fidelity and naturalness terms of TMQI and uses the improved index
+    as an objective for tone-mapping optimization.
+  subtopics:
+  - tone-contrast
+  - hdr-wcg
+castleCSF:
+  first_published: '2024-04-04'
+  date_source: https://api.crossref.org/works/10.1167/jov.24.4.5
+  bibtex: "@misc{doi101167jov2445,\n  title={castleCSF — A contrast sensitivity function of color, area, spatiotemporal\
+    \ frequency, luminance and eccentricity},\n  author={Maliha Ashraf and Rafał K. Mantiuk and Alexandre Chapiro\
+    \ and Sophie Wuerger},\n  year={2024},\n  doi={10.1167/jov.24.4.5},\n  url={https://doi.org/10.1167/jov.24.4.5}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1167/jov.24.4.5
+  types:
+  - metric
+  classification_source: https://doi.org/10.1167/jov.24.4.5
+  classification_evidence: Analytic CSF fitted to 18 data sets, covering spatial / temporal frequency, any color
+    direction, luminance, background chromaticity, eccentricity and area; the sensitivity model inside ColorVideoVDP.
+  subtopics:
+  - tone-contrast
+  datasets:
+  - castleCSF data
+  dataset_source: https://github.com/gfxdisp/castleCSF
+  dataset_evidence: 'Explicit association with castleCSF data: author resource release, benchmark or cited evaluation;
+    see the metric and dataset source descriptions.'
+TM metric adaptation:
+  first_published: '2026-07-19'
+  date_source: https://api.crossref.org/works/10.1145/3799902.3811107
+  bibtex: "@misc{doi10114537999023811107,\n  title={Adapting Quality Metrics to Tone Mapping},\n  author={Kenneth\
+    \ Chen and Dongyeon Kim and Yuta Asano and Alexandre Chapiro and Qi Sun and Rafał K. Mantiuk},\n  year={2026},\n\
+    \  doi={10.1145/3799902.3811107},\n  url={https://doi.org/10.1145/3799902.3811107}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1145/3799902.3811107
+  types:
+  - metric
+  classification_source: https://doi.org/10.1145/3799902.3811107
+  classification_evidence: Converts HDR reference and tone-mapped SDR test to photometric values with a display
+    model and re-encodes both with a perceptual transfer function, so general metrics beat tone-mapping-specific
+    ones; introduces ColorVideoVDP-tm.
+  subtopics:
+  - tone-contrast
+  - hdr-wcg
+  datasets:
+  - TMQ-ME
+  dataset_source: https://github.com/NYU-ICL/TM-metric-adaptation
+  dataset_evidence: 'Explicit association with TMQ-ME: author resource release, benchmark or cited evaluation; see
+    the metric and dataset source descriptions.'
+TPIPS:
+  first_published: '2026-07-20'
+  date_source: https://arxiv.org/abs/2607.18237
+  bibtex: "@misc{arxiv260718237,\n  title={The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual\
+    \ Metric},\n  author={Sheng-Yu Wang and Yotam Nitzan and Aaron Hertzmann and Jun-Yan Zhu and Eli Shechtman and\
+    \ Alexei A. Efros and Richard Zhang},\n  year={2026},\n  eprint={2607.18237},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2607.18237}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2607.18237
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2607.18237
+  classification_evidence: To distinguish different meanings of visual similarity, tunes a vision-language model
+    on human judgments conditioned on free-form attributes such as subject color or lighting; the recommended embedding
+    model compares image representations without pixel correspondence.
+  subtopics:
+  - text-conditioned
+  datasets:
+  - TPIPS Odd-One-Out
+  - TPIPS Cross-Algorithm 2AFC
+  dataset_source: https://github.com/adobe-research/TPIPS
+  dataset_evidence: 'Explicit association with TPIPS Cross-Algorithm 2AFC: author resource release, benchmark or
+    cited evaluation; see the metric and dataset source descriptions.'
+Contextual Loss:
+  first_published: '2018-10-09'
+  date_source: https://api.crossref.org/works/10.1007/978-3-030-01264-9_47
+  bibtex: "@misc{doi101007978303001264947,\n  title={The Contextual Loss for Image Transformation with Non-aligned\
+    \ Data},\n  author={Roey Mechrez and Itamar Talmi and Lihi Zelnik-Manor},\n  year={2018},\n  doi={10.1007/978-3-030-01264-9_47},\n\
+    \  url={https://doi.org/10.1007/978-3-030-01264-9_47}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1007/978-3-030-01264-9_47
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/978-3-030-01264-9_47
+  classification_evidence: Each feature is matched to its most similar feature anywhere in the other image instead
+    of the one at the same coordinates.
+CoBi:
+  bibtex: "@misc{doi101109cvpr201900388,\n  title={Zoom to Learn, Learn to Zoom},\n  author={Xuaner Zhang and Qifeng\
+    \ Chen and Ren Ng and Vladlen Koltun},\n  year={2019},\n  doi={10.1109/CVPR.2019.00388},\n  url={https://doi.org/10.1109/CVPR.2019.00388}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/CVPR.2019.00388
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/CVPR.2019.00388
+  classification_evidence: Contextual bilateral loss, contextual matching plus a spatial-distance penalty, applied
+    to RGB patches and VGG features to train on mildly misaligned SR-RAW pairs.
+SIFID:
+  first_published: '2019-05-02'
+  date_source: https://arxiv.org/abs/1905.01164
+  bibtex: "@misc{arxiv190501164,\n  title={SinGAN: Learning a Generative Model from a Single Natural Image},\n \
+    \ author={Tamar Rott Shaham and Tali Dekel and Tomer Michaeli},\n  year={2019},\n  eprint={1905.01164},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/1905.01164}\n}"
+  bibtex_source: https://arxiv.org/abs/1905.01164
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/1905.01164
+  classification_evidence: Single-image FID, the Fréchet distance between the means and covariances of internal
+    deep features of two images.
+STROTSS:
+  first_published: '2019-04-29'
+  date_source: https://arxiv.org/abs/1904.12785
+  bibtex: "@misc{arxiv190412785,\n  title={Style Transfer by Relaxed Optimal Transport and Self-Similarity},\n \
+    \ author={Nicholas Kolkin and Jason Salavon and Greg Shakhnarovich},\n  year={2019},\n  eprint={1904.12785},\n\
+    \  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/1904.12785}\n}"
+  bibtex_source: https://arxiv.org/abs/1904.12785
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/1904.12785
+  classification_evidence: Relaxed optimal-transport distance between two sets of deep features, used as a style
+    loss; position-free by construction.
+E-LPIPS:
+  first_published: '2019-06-10'
+  date_source: https://arxiv.org/abs/1906.03973
+  bibtex: "@misc{arxiv190603973,\n  title={E-LPIPS: Robust Perceptual Image Similarity via Random Transformation\
+    \ Ensembles},\n  author={Markus Kettunen and Erik Härkönen and Jaakko Lehtinen},\n  year={2019},\n  eprint={1906.03973},\n\
+    \  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/1906.03973}\n}"
+  bibtex_source: https://arxiv.org/abs/1906.03973
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/1906.03973
+  classification_evidence: Averages LPIPS over random transformations (shifts, flips, axis swaps, downscaling, color
+    permutation and scaling, dropout) applied identically to both images, mainly against adversarial attacks.
+DISTS:
+  bibtex: "@misc{doi101109tpami20203045810,\n  title={Image Quality Assessment: Unifying Structure and Texture Similarity},\n\
+    \  author={Keyan Ding and Kede Ma and Shiqi Wang and Eero P. Simoncelli},\n  year={2020},\n  doi={10.1109/tpami.2020.3045810},\n\
+    \  url={https://doi.org/10.1109/tpami.2020.3045810}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tpami.2020.3045810
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TPAMI.2020.3045810
+  classification_evidence: Compares spatial means (texture) and correlations (structure) of VGG feature maps; reported
+    relatively insensitive to mild geometric transformations such as translation and dilation.
+Projected Distribution Loss:
+  first_published: '2021-05-23'
+  date_source: https://api.crossref.org/works/10.1109/ICCP51581.2021.9466271
+  bibtex: "@misc{doi101109iccp5158120219466271,\n  title={Projected Distribution Loss for Image Enhancement},\n\
+    \  author={Mauricio Delbracio and Hossein Talebei and Pevman Milanfar},\n  year={2021},\n  doi={10.1109/ICCP51581.2021.9466271},\n\
+    \  url={https://doi.org/10.1109/ICCP51581.2021.9466271}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/ICCP51581.2021.9466271
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/ICCP51581.2021.9466271
+  classification_evidence: Matches 1-D projections of deep-feature distributions without forcing features to sit
+    at the same spatial positions.
+A-DISTS:
+  first_published: '2021-10-17'
+  date_source: https://api.crossref.org/works/10.1145/3474085.3475419
+  bibtex: "@misc{doi10114534740853475419,\n  title={Locally Adaptive Structure and Texture Similarity for Image\
+    \ Quality Assessment},\n  author={Keyan Ding and Yi Liu and Xueyi Zou and Shiqi Wang and Kede Ma},\n  year={2021},\n\
+    \  doi={10.1145/3474085.3475419},\n  url={https://doi.org/10.1145/3474085.3475419}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1145/3474085.3475419
+  types:
+  - metric
+  classification_source: https://doi.org/10.1145/3474085.3475419
+  classification_evidence: DISTS with locally adaptive weights between its texture and structure terms, set by a
+    dispersion index of the local content.
+Sliced Wasserstein texture loss:
+  first_published: '2020-06-12'
+  date_source: https://arxiv.org/abs/2006.07229
+  bibtex: "@misc{arxiv200607229,\n  title={A Sliced Wasserstein Loss for Neural Texture Synthesis},\n  author={Eric\
+    \ Heitz and Kenneth Vanhoey and Thomas Chambon and Laurent Belcour},\n  year={2020},\n  eprint={2006.07229},\n\
+    \  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2006.07229}\n}"
+  bibtex_source: https://arxiv.org/abs/2006.07229
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2006.07229
+  classification_evidence: Sliced Wasserstein distance between VGG-19 feature distributions; the deep-feature counterpart
+    of MS-SWD's pixel-patch distributions.
+CVRKD:
+  first_published: '2022-06-28'
+  date_source: https://api.crossref.org/works/10.1609/aaai.v36i3.20221
+  bibtex: "@misc{doi101609aaaiv36i320221,\n  title={Content-Variant Reference Image Quality Assessment via Knowledge\
+    \ Distillation},\n  author={Guanghao Yin and Wei Wang and Zehuan Yuan and Chuchu Han and Wei Ji and Shouqian\
+    \ Sun and Changhu Wang},\n  year={2022},\n  doi={10.1609/aaai.v36i3.20221},\n  url={https://doi.org/10.1609/aaai.v36i3.20221}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1609/aaai.v36i3.20221
+  types:
+  - metric
+  classification_source: https://doi.org/10.1609/aaai.v36i3.20221
+  classification_evidence: Uses a high-quality image with different content as the reference; a student distilled
+    from a full-reference teacher predicts quality from this non-aligned reference.
+DeepWSD:
+  first_published: '2022-10-10'
+  date_source: https://api.crossref.org/works/10.1145/3503161.3548193
+  bibtex: "@misc{doi10114535031613548193,\n  title={DeepWSD: Projecting Degradations in Perceptual Space to Wasserstein\
+    \ Distance in Deep Feature Space},\n  author={Xingran Liao and Baoliang Chen and Hanwei Zhu and Shiqi Wang and\
+    \ Mingliang Zhou and Sam Kwong},\n  year={2022},\n  doi={10.1145/3503161.3548193},\n  url={https://doi.org/10.1145/3503161.3548193}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1145/3503161.3548193
+  types:
+  - metric
+  classification_source: https://doi.org/10.1145/3503161.3548193
+  classification_evidence: Training-free. 1-D Wasserstein distances between feature distributions in small windows
+    of the image and of each VGG layer.
+ST-LPIPS:
+  first_published: '2022-11-03'
+  date_source: https://api.crossref.org/works/10.1007/978-3-031-19797-0_6
+  bibtex: "@misc{doi10100797830311979706,\n  title={Shift-Tolerant Perceptual Similarity Metric},\n  author={Abhijay\
+    \ Ghildyal and Feng Liu},\n  year={2022},\n  doi={10.1007/978-3-031-19797-0_6},\n  url={https://doi.org/10.1007/978-3-031-19797-0_6}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1007/978-3-031-19797-0_6
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/978-3-031-19797-0_6
+  classification_evidence: Redesigns the LPIPS backbone (anti-aliasing, pooling, strides, padding) so that imperceptible
+    shifts of a few pixels barely change the score.
+DreamSim:
+  first_published: '2023-06-15'
+  date_source: https://arxiv.org/abs/2306.09344
+  bibtex: "@misc{arxiv230609344,\n  title={DreamSim: Learning New Dimensions of Human Visual Similarity using Synthetic\
+    \ Data},\n  author={Stephanie Fu and Netanel Tamir and Shobhita Sundaram and Lucy Chai and Richard Zhang and\
+    \ Tali Dekel and Phillip Isola},\n  year={2023},\n  eprint={2306.09344},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2306.09344}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2306.09344
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2306.09344
+  classification_evidence: Concatenated CLIP, OpenCLIP and DINO embeddings fine-tuned on human similarity triplets
+    (NIGHTS); focuses on foreground objects and semantics while staying sensitive to color and layout.
+  datasets:
+  - NIGHTS
+  dataset_source: https://github.com/ssundaram21/dreamsim
+  dataset_evidence: 'Explicit association with NIGHTS: author resource release, benchmark or cited evaluation; see
+    the metric and dataset source descriptions.'
+MIPM:
+  first_published: '2023-12-28'
+  date_source: https://api.crossref.org/works/10.1007/978-981-99-8552-4_35
+  bibtex: "@misc{doi101007978981998552435,\n  title={Misalignment Insensitive Perceptual Metric for Full Reference\
+    \ Image Quality Assessment},\n  author={Shunyu Yao and Yue Cao and Yabo Zhang and Wangmeng Zuo},\n  year={2023},\n\
+    \  doi={10.1007/978-981-99-8552-4_35},\n  url={https://doi.org/10.1007/978-981-99-8552-4_35}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1007/978-981-99-8552-4_35
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/978-981-99-8552-4_35
+  classification_evidence: Wasserstein differences between deep-feature distributions in overlapping local windows
+    (LOWD) with channel attention, aimed at misaligned GAN restoration results.
+DepictQA:
+  first_published: '2024-11-23'
+  date_source: https://api.crossref.org/works/10.1007/978-3-031-72970-6_15
+  bibtex: "@misc{doi101007978303172970615,\n  title={Depicting Beyond Scores: Advancing Image Quality Assessment\
+    \ Through Multi-modal Language Models},\n  author={Zhiyuan You and Zheyuan Li and Jinjin Gu and Zhenfei Yin\
+    \ and Tianfan Xue and Chao Dong},\n  year={2024},\n  doi={10.1007/978-3-031-72970-6_15},\n  url={https://doi.org/10.1007/978-3-031-72970-6_15}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1007/978-3-031-72970-6_15
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/978-3-031-72970-6_15
+  classification_evidence: A multimodal LLM compares a reference with two test images in language; the authors note
+    that score-based metrics disagree with people when images are misaligned.
+DOSS:
+  bibtex: "@misc{doi101109tbc20233294835,\n  title={Full-Reference Image Quality Assessment: Addressing Content\
+    \ Misalignment Issue by Comparing Order Statistics of Deep Features},\n  author={Xingran Liao and Xuekai Wei\
+    \ and Mingliang Zhou and Sam Kwong},\n  year={2024},\n  doi={10.1109/tbc.2023.3294835},\n  url={https://doi.org/10.1109/tbc.2023.3294835}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/tbc.2023.3294835
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/tbc.2023.3294835
+  classification_evidence: Sorts deep features before comparing them, so the order statistics no longer depend on
+    where content sits.
+GRIDS:
+  bibtex: "@misc{doi101109tip20243390565,\n  title={Graph-Represented Distribution Similarity Index for Full-Reference\
+    \ Image Quality Assessment},\n  author={Wenhao Shen and Mingliang Zhou and Jun Luo and Zhengguo Li and Sam Kwong},\n\
+    \  year={2024},\n  doi={10.1109/tip.2024.3390565},\n  url={https://doi.org/10.1109/tip.2024.3390565}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2024.3390565
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/tip.2024.3390565
+  classification_evidence: Represents deep features as graphs and compares their distributions.
+DeepDC:
+  bibtex: "@misc{doi101109tip20253635025,\n  title={DeepDC: Deep Distance Correlation as a Perceptual Image Quality\
+    \ Evaluator},\n  author={Hanwei Zhu and Baoliang Chen and Lingyu Zhu and Shiqi Wang and Weisi Lin},\n  year={2025},\n\
+    \  doi={10.1109/tip.2025.3635025},\n  url={https://doi.org/10.1109/tip.2025.3635025}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2025.3635025
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2025.3635025
+  classification_evidence: Distance correlation between deep feature channels treated as observations; does not
+    require point-by-point alignment and is evaluated on a geometric-transformation set.
+Puzzle Similarity:
+  first_published: '2025-10-19'
+  date_source: https://api.crossref.org/works/10.1109/iccv51701.2025.02682
+  bibtex: "@misc{doi101109iccv51701202502682,\n  title={Puzzle Similarity: A Perceptually-Guided Cross-Reference\
+    \ Metric for Artifact Detection in 3D Scene Reconstructions},\n  author={Nicolai Hermann and Jorge Condor and\
+    \ Piotr Didyk},\n  year={2025},\n  doi={10.1109/iccv51701.2025.02682},\n  url={https://doi.org/10.1109/iccv51701.2025.02682}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/iccv51701.2025.02682
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/ICCV51701.2025.02682
+  classification_evidence: Builds a patch-feature distribution from training views and localizes artifacts in novel
+    views without an aligned reference.
+  subtopics:
+  - reference-geometry
+DeepSSIM:
+  bibtex: "@misc{doi101109tpami20253627285,\n  title={Structural Similarity in Deep Features: Unified Image Quality\
+    \ Assessment Robust to Geometrically Disparate Reference},\n  author={Keke Zhang and Weiling Chen and Tiesong\
+    \ Zhao and Zhou Wang},\n  year={2026},\n  doi={10.1109/tpami.2025.3627285},\n  url={https://doi.org/10.1109/tpami.2025.3627285}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/tpami.2025.3627285
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TPAMI.2025.3627285
+  classification_evidence: SSIM-style comparison of Gram matrices of VGG16 conv5_1 features; summing over positions
+    discards location, which handles super-resolution and retargeting references.
+  subtopics:
+  - reference-geometry
+MIIDP:
+  bibtex: "@misc{doi101016jeswa2025130385,\n  title={Misalignment-tolerant perceptual similarity metric for full\
+    \ reference image dehazing quality assessment},\n  author={Jiyou Chen and Haopeng Liu and Huihuang Zhao and\
+    \ Gaobo Yang and Wenqi Ren},\n  year={2026},\n  doi={10.1016/j.eswa.2025.130385},\n  url={https://doi.org/10.1016/j.eswa.2025.130385}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1016/j.eswa.2025.130385
+  types:
+  - metric
+  classification_source: https://doi.org/10.1016/j.eswa.2025.130385
+  classification_evidence: Replaces continuous CNN features with a discrete VQ codebook representation that does
+    not depend on position, for dehazing results that are misaligned with the reference.
+MSDS:
+  bibtex: "@misc{doi101109lsp20263726843,\n  title={MSDS: Deep Structural Similarity With Multiscale Representation},\n\
+    \  author={Danling Kang and Xue-Hua Chen and Bin Liu and Keke Zhang and Weiling Chen and Tiesong Zhao},\n  year={2026},\n\
+    \  doi={10.1109/lsp.2026.3726843},\n  url={https://doi.org/10.1109/lsp.2026.3726843}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/lsp.2026.3726843
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/LSP.2026.3726843
+  classification_evidence: Computes DeepSSIM on every pyramid level and fuses the scores with a few learned global
+    weights; consistent gains over single-scale DeepSSIM.
+MRFEM-KL:
+  bibtex: "@misc{doi101016jdsp2026106028,\n  title={Image quality assessment using multi-branch residual feature\
+    \ enhancement and adaptive distribution metric},\n  author={Di Chen and Xinbo Geng and Mianzhao Wang and Chen\
+    \ Jia and Xu Cheng and Sessien Komlan Adeladjou Segla and Fan Shi},\n  year={2026},\n  doi={10.1016/j.dsp.2026.106028},\n\
+    \  url={https://doi.org/10.1016/j.dsp.2026.106028}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1016/j.dsp.2026.106028
+  types:
+  - metric
+  classification_source: https://doi.org/10.1016/j.dsp.2026.106028
+  classification_evidence: Adds a multi-branch residual enhancement module to VGG19 and compares feature distributions
+    in sliding windows with KL divergence plus cosine distance.
+CrossScore:
+  first_published: '2024-04-22'
+  date_source: https://arxiv.org/abs/2404.14409
+  bibtex: "@misc{arxiv240414409,\n  title={CrossScore: Towards Multi-View Image Evaluation and Scoring},\n  author={Zirui\
+    \ Wang and Wenjing Bian and Victor Adrian Prisacariu},\n  year={2024},\n  eprint={2404.14409},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2404.14409}\n}"
+  bibtex_source: https://arxiv.org/abs/2404.14409
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2404.14409
+  classification_evidence: Cross-attention network that predicts an SSIM map for a rendered view from other views
+    of the same scene, trained on data collected during novel-view-synthesis optimization, so no aligned ground
+    truth is needed.
+  subtopics:
+  - reference-geometry
+NOVA:
+  first_published: '2025-11-11'
+  date_source: https://arxiv.org/abs/2511.08155
+  bibtex: "@misc{arxiv251108155,\n  title={Non-Aligned Reference Image Quality Assessment for Novel View Synthesis},\n\
+    \  author={Abhijay Ghildyal and Rajesh Sureddi and Nabajeet Barman and Saman Zadtootaghaj and Alan Bovik},\n\
+    \  year={2025},\n  eprint={2511.08155},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2511.08155}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2511.08155
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2511.08155
+  classification_evidence: Cosine distance between LoRA-tuned DINOv2 embeddings of a rendered view and a nearby
+    non-aligned reference view, trained with a contrastive triplet loss under DISTS / DeepDC supervision on synthetic
+    distortions.
+  subtopics:
+  - reference-geometry
+  datasets:
+  - NVS-NAR-IQA
+  dataset_source: https://github.com/stootaghaj/NOVA
+  dataset_evidence: 'Explicit association with NVS-NAR-IQA: author resource release, benchmark or cited evaluation;
+    see the metric and dataset source descriptions.'
+PR-IQA:
+  first_published: '2026-04-06'
+  date_source: https://arxiv.org/abs/2604.04576
+  bibtex: "@misc{arxiv260404576,\n  title={PR-IQA: Partial-Reference Image Quality Assessment for Diffusion-Based\
+    \ Novel View Synthesis},\n  author={Inseong Choi and Siwoo Lee and Seung-Hun Nam and Soohwan Song},\n  year={2026},\n\
+    \  eprint={2604.04576},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2604.04576}\n}"
+  bibtex_source: https://arxiv.org/abs/2604.04576
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2604.04576
+  classification_evidence: Computes a quality map in the region a generated view shares with a reference view taken
+    from another pose, then completes it to a dense per-pixel map with a cross-attention U-Net.
+  subtopics:
+  - reference-geometry
+SCODA:
+  first_published: '2026-09-07'
+  date_source: https://arxiv.org/abs/2609.07346
+  bibtex: "@misc{arxiv260907346,\n  title={From Explicit References to Scene Manifolds: Distributional Fidelity\
+    \ and Realism for Radiance Field Quality Assessment},\n  author={Saeed Mahmoudpour and Gi-Mun Um and Hyon-Gon\
+    \ Choo and Peter Schelkens},\n  year={2026},\n  eprint={2609.07346},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2609.07346}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2609.07346
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2609.07346
+  classification_evidence: Fits a multivariate Gaussian to deep features of clean views of a scene and scores a
+    rendered view by its deviation from it (fidelity), fused with a patch-discriminator realism score; no reference
+    needs to match the test pose.
+  subtopics:
+  - reference-geometry
+CFM:
+  types:
+  - metric
+  classification_source: https://openaccess.thecvf.com/content/CVPR2026/html/Fang_Too_Vivid_to_Be_Real_Benchmarking_and_Calibrating_Generative_Color_CVPR_2026_paper.html
+  classification_evidence: Single-image color-fidelity score from a multimodal encoder trained on the Color Fidelity
+    Dataset, which orders real and generated images by color realism; it penalizes the exaggerated saturation and
+    contrast that preference-trained metrics reward.
+  subtopics:
+  - color-realism
+  datasets:
+  - CFD (Color Fidelity Dataset)
+  dataset_source: https://github.com/ZhengyaoFang/CFM
+  dataset_evidence: 'Explicit association with CFD (Color Fidelity Dataset): author resource release, benchmark
+    or cited evaluation; see the metric and dataset source descriptions.'
+CIELAB ΔE*ab (CIE76):
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.25039/TR.015.2018
+  classification_evidence: Euclidean distance in CIELAB. Simple and still widely reported, but over-weights chroma
+    differences of saturated colors.
+  subtopics:
+  - local-discrimination
+CMC l:c:
+  first_published: '2008-10-22'
+  date_source: https://api.crossref.org/works/10.1111/j.1478-4408.1984.tb00969.x
+  bibtex: "@misc{doi101111j147844081984tb00969x,\n  title={Modification to the JPC79 Colour–difference Formula},\n\
+    \  author={F J J Clarke and R McDonald and B Rigg},\n  year={1984},\n  doi={10.1111/j.1478-4408.1984.tb00969.x},\n\
+    \  url={https://doi.org/10.1111/j.1478-4408.1984.tb00969.x}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1111/j.1478-4408.1984.tb00969.x
+  types:
+  - metric
+  classification_source: https://doi.org/10.1111/j.1478-4408.1984.tb00969.x
+  classification_evidence: Weights lightness, chroma and hue differences by position in color space; l:c (usually
+    2:1) sets acceptability vs perceptibility. Asymmetric in its two inputs.
+  subtopics:
+  - local-discrimination
+CIE94:
+  first_published: '2008-10-22'
+  date_source: https://api.crossref.org/works/10.1111/j.1478-4408.1995.tb01688.x
+  bibtex: "@misc{doi101111j147844081995tb01688x,\n  title={CIE94‐a new colour‐difference formula*},\n  author={R.\
+    \ McDonald and K J Smith},\n  year={1995},\n  doi={10.1111/j.1478-4408.1995.tb01688.x},\n  url={https://doi.org/10.1111/j.1478-4408.1995.tb01688.x}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1111/j.1478-4408.1995.tb01688.x
+  types:
+  - metric
+  classification_source: https://doi.org/10.1111/j.1478-4408.1995.tb01688.x
+  classification_evidence: Chroma-dependent weighting of ΔC and ΔH on top of CIELAB; the CIE recommendation between
+    ΔE*ab and CIEDE2000 (CIE 116-1995).
+  subtopics:
+  - local-discrimination
+CIEDE2000:
+  first_published: '2001-08-28'
+  date_source: https://api.crossref.org/works/10.1002/col.1049
+  bibtex: "@misc{doi101002col1049,\n  title={The development of the CIE 2000 colour‐difference formula: CIEDE2000},\n\
+    \  author={M. R. Luo and G. Cui and B. Rigg},\n  year={2001},\n  doi={10.1002/col.1049},\n  url={https://doi.org/10.1002/col.1049}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.1049
+  types:
+  - metric
+  classification_source: https://doi.org/10.1002/col.1049
+  classification_evidence: Adds lightness, chroma and hue weighting functions, a chroma-hue interaction term for
+    blues and a rescaled a* axis for grays; the current CIE / ISO standard formula.
+  subtopics:
+  - local-discrimination
+  datasets:
+  - CIEDE2000 test data
+  dataset_source: https://hajim.rochester.edu/ece/sites/gsharma/ciede2000/
+  dataset_evidence: 'Explicit association with CIEDE2000 test data: author resource release, benchmark or cited
+    evaluation; see the metric and dataset source descriptions.'
+DIN99:
+  first_published: '2002-06-17'
+  date_source: https://api.crossref.org/works/10.1002/col.10066
+  bibtex: "@misc{doi101002col10066,\n  title={Uniform colour spaces based on the DIN99 colour‐difference formula},\n\
+    \  author={G. Cui and M. R. Luo and B. Rigg and G. Roesler and K. Witt},\n  year={2002},\n  doi={10.1002/col.10066},\n\
+    \  url={https://doi.org/10.1002/col.10066}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.10066
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.1002/col.10066
+  classification_evidence: Logarithmic lightness and rotated, compressed chroma axes so that plain Euclidean distance
+    approximates perceived differences (DIN99 and the DIN99b-d variants).
+  subtopics:
+  - local-discrimination
+CAM02-UCS:
+  first_published: '2006-07-05'
+  date_source: https://api.crossref.org/works/10.1002/col.20227
+  bibtex: "@misc{doi101002col20227,\n  title={Uniform colour spaces based on CIECAM02 colour appearance model},\n\
+    \  author={M. Ronnier Luo and Guihua Cui and Changjun Li},\n  year={2006},\n  doi={10.1002/col.20227},\n  url={https://doi.org/10.1002/col.20227}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.20227
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.1002/col.20227
+  classification_evidence: Three uniform spaces derived from CIECAM02 for small (SCD), large (LCD) and general (UCS)
+    color differences; accounts for viewing conditions.
+  subtopics:
+  - local-discrimination
+Power functions:
+  first_published: '2015-01-09'
+  date_source: https://api.crossref.org/works/10.1364/oe.23.000597
+  bibtex: "@misc{doi101364oe23000597,\n  title={Power functions improving the performance of color-difference formulas},\n\
+    \  author={Min Huang and Guihua Cui and Manuel Melgosa and Manuel Sánchez-Marañón and Changjun Li and M. Ronnier\
+    \ Luo and Haoxue Liu},\n  year={2015},\n  doi={10.1364/oe.23.000597},\n  url={https://doi.org/10.1364/oe.23.000597}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1364/oe.23.000597
+  types:
+  - metric
+  classification_source: https://doi.org/10.1364/OE.23.000597
+  classification_evidence: A power-law correction ΔE' = a·ΔE^b fitted per formula that improves agreement with visual
+    data for CIEDE2000, CAM02-UCS and others.
+  subtopics:
+  - local-discrimination
+CAM16-UCS:
+  first_published: '2017-06-10'
+  date_source: https://api.crossref.org/works/10.1002/col.22131
+  bibtex: "@misc{doi101002col22131,\n  title={Comprehensive color solutions: CAM16, CAT16, and CAM16‐UCS},\n  author={Changjun\
+    \ Li and Zhiqiang Li and Zhifeng Wang and Yang Xu and Ming Ronnier Luo and Guihua Cui and Manuel Melgosa and\
+    \ Michael H. Brill and Michael Pointer},\n  year={2017},\n  doi={10.1002/col.22131},\n  url={https://doi.org/10.1002/col.22131}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.22131
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.1002/col.22131
+  classification_evidence: Simplified successor of CIECAM02 with the CAT16 chromatic adaptation transform and a
+    uniform space for color differences under stated viewing conditions.
+  subtopics:
+  - local-discrimination
+Jzazbz:
+  first_published: '2017-06-22'
+  date_source: https://api.crossref.org/works/10.1364/oe.25.015131
+  bibtex: "@misc{doi101364oe25015131,\n  title={Perceptually uniform color space for image signals including high\
+    \ dynamic range and wide gamut},\n  author={Muhammad Safdar and Guihua Cui and Youn Jin Kim and Ming Ronnier\
+    \ Luo},\n  year={2017},\n  doi={10.1364/oe.25.015131},\n  url={https://doi.org/10.1364/oe.25.015131}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1364/oe.25.015131
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.1364/OE.25.015131
+  classification_evidence: PQ-based perceptually uniform space for HDR and wide-gamut signals with absolute luminance
+    input, aiming to predict small and large color differences and hue linearity.
+  subtopics:
+  - local-discrimination
+  - hdr-wcg
+ΔE ITP:
+  types:
+  - metric
+  classification_source: https://www.itu.int/rec/R-REC-BT.2124-0-201901-I/en
+  classification_evidence: 720·‖Δ(I, T, P)‖ in ICtCp on BT.2100 PQ signals; 1 unit is about one just-noticeable
+    difference at the most sensitive adaptation state.
+  subtopics:
+  - local-discrimination
+HyAB:
+  first_published: '2019-11-14'
+  date_source: https://api.crossref.org/works/10.1002/col.22451
+  bibtex: "@misc{doi101002col22451,\n  title={Distance metrics for very large color differences},\n  author={Saeedeh\
+    \ Abasi and Mohammad Amani Tehran and Mark D. Fairchild},\n  year={2019},\n  doi={10.1002/col.22451},\n  url={https://doi.org/10.1002/col.22451}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.22451
+  types:
+  - metric
+  classification_source: https://doi.org/10.1002/col.22451
+  classification_evidence: City-block lightness difference plus Euclidean a*b* distance; the best of the tested
+    metrics for very large differences (about 10 ΔE*ab or more). Used inside FLIP.
+  subtopics:
+  - local-discrimination
+ZCAM:
+  first_published: '2021-02-10'
+  date_source: https://api.crossref.org/works/10.1364/oe.413659
+  bibtex: "@misc{doi101364oe413659,\n  title={ZCAM, a colour appearance model based on a high dynamic range uniform\
+    \ colour space},\n  author={Muhammad Safdar and Jon Yngve Hardeberg and Ming Ronnier Luo},\n  year={2021},\n\
+    \  doi={10.1364/oe.413659},\n  url={https://doi.org/10.1364/oe.413659}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1364/oe.413659
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.1364/OE.413659
+  classification_evidence: Color appearance model built on Jzazbz that predicts ten appearance attributes for HDR
+    content, with accuracy at least on par with CIECAM02 and CAM16.
+  subtopics:
+  - local-discrimination
+  - hdr-wcg
+sUCS / sCAM:
+  first_published: '2024-01-16'
+  date_source: https://api.crossref.org/works/10.1364/oe.510196
+  bibtex: "@misc{doi101364oe510196,\n  title={Simple color appearance model (sCAM) based on simple uniform color\
+    \ space (sUCS)},\n  author={M. Li and M. R. Luo},\n  year={2024},\n  doi={10.1364/oe.510196},\n  url={https://doi.org/10.1364/oe.510196}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1364/oe.510196
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.1364/OE.510196
+  classification_evidence: A structurally simple uniform space and appearance model that ranks first or second overall
+    on 28 uniformity and 6 hue-linearity data sets.
+  subtopics:
+  - local-discrimination
+HDR-WCG projection space:
+  first_published: '2024-08-09'
+  date_source: https://api.crossref.org/works/10.1364/oe.530213
+  bibtex: "@misc{doi101364oe530213,\n  title={Towards perceptual uniformity and HDR-WCG image processing: a projection-based\
+    \ color space},\n  author={Yiming Huang and Haisong Xu and Yuntao Zhang and Bing Hu and Jiaci Deng and Li Li},\n\
+    \  year={2024},\n  doi={10.1364/oe.530213},\n  url={https://doi.org/10.1364/oe.530213}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1364/oe.530213
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.1364/OE.530213
+  classification_evidence: Uniform space for HDR / wide-gamut processing built from two 3D projection matrices and
+    a revised nonlinearity, evaluated with STRESS, PU-PSNR, PU-SSIM and HDR-VDP-3.
+  subtopics:
+  - local-discrimination
+  - hdr-wcg
+Riemannian sinusoidal ΔE:
+  first_published: '2024-04-23'
+  date_source: https://api.crossref.org/works/10.1364/oe.520947
+  bibtex: "@misc{doi101364oe520947,\n  title={Riemannian color difference metric for spatial sinusoidal color variations},\n\
+    \  author={Patrick Candry and Patrick De Visschere and Kristiaan Neyts},\n  year={2024},\n  doi={10.1364/oe.520947},\n\
+    \  url={https://doi.org/10.1364/oe.520947}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1364/oe.520947
+  types:
+  - metric
+  classification_source: https://doi.org/10.1364/OE.520947
+  classification_evidence: Riemannian color-difference metric for color variations that are sinusoidal in space,
+    i.e. color difference that depends on spatial frequency rather than on two uniform patches.
+  subtopics:
+  - local-discrimination
+PCS26-UCS:
+  bibtex: "@misc{doi101109access20263728597,\n  title={PCS26-UCS: A Perceptually Uniform Color Space Preserving\
+    \ Additive Color Mixture},\n  author={Valerii A. Timofeev and Olga A. Basova and Ivan A. Konovalenko and Yakov\
+    \ V. Bogdanov and Valentina P. Bozhkova and Dmitry P. Nikolaev},\n  year={2026},\n  doi={10.1109/access.2026.3728597},\n\
+    \  url={https://doi.org/10.1109/access.2026.3728597}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/access.2026.3728597
+  types:
+  - metric
+  - color-space
+  classification_source: https://doi.org/10.1109/ACCESS.2026.3728597
+  classification_evidence: Uniform space that keeps additive mixtures on straight lines while reaching CAM16-UCS-level
+    uniformity and better hue linearity.
+  subtopics:
+  - local-discrimination
+Oklab:
+  types:
+  - metric
+  - color-space
+  classification_source: https://bottosson.github.io/posts/oklab/
+  classification_evidence: IPT-like space (matrix, cube-root LMS, matrix) fitted to CAM16 lightness and chroma predictions
+    and to IPT hue; its Euclidean distance (ΔEOK) is the color difference CSS Color 4 uses for gamut mapping.
+  subtopics:
+  - local-discrimination
+Helmlab:
+  first_published: '2026-02-26'
+  date_source: https://arxiv.org/abs/2602.23010
+  bibtex: "@misc{arxiv260223010,\n  title={Helmlab: A Two-Space Family of Analytical, Data-Driven Color Spaces for\
+    \ UI Design Systems},\n  author={Gorkem Yildiz},\n  year={2026},\n  eprint={2602.23010},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2602.23010}\n}"
+  bibtex_source: https://arxiv.org/abs/2602.23010
+  types:
+  - metric
+  - color-space
+  classification_source: https://arxiv.org/abs/2602.23010
+  classification_evidence: Analytical XYZ-to-Lab transform with learned matrices, power compression, Fourier hue
+    correction and a Helmholtz–Kohlrausch lightness term; its MetricSpace variant reports STRESS 22.5 on COMBVD
+    versus 29.2 for CIEDE2000.
+  subtopics:
+  - local-discrimination
+Oklch+:
+  first_published: '2026-06-03'
+  date_source: https://arxiv.org/abs/2606.05255
+  bibtex: "@misc{arxiv260605255,\n  title={Oklch+: A Three-Parameter Extension of Oklab for Improved Color Difference\
+    \ Prediction},\n  author={Naoyuki Uchida},\n  year={2026},\n  eprint={2606.05255},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2606.05255}\n}"
+  bibtex_source: https://arxiv.org/abs/2606.05255
+  types:
+  - metric
+  - color-space
+  classification_source: https://arxiv.org/abs/2606.05255
+  classification_evidence: Adds a power function on L and a Naka–Rushton compression on chroma to Oklab, with three
+    parameters fitted to color-difference data; Euclidean distance reaches STRESS 29.1 on COMBVD, level with CIEDE2000
+    (Oklab 47.4).
+  subtopics:
+  - local-discrimination
+ML color difference (COLIBRI):
+  first_published: '2026-09-30'
+  date_source: https://arxiv.org/abs/2609.39130
+  bibtex: "@misc{arxiv260939130,\n  title={Perceptual Color Difference Modeling Using Machine Learning and Human\
+    \ Similarity Judgments},\n  author={Elnara Kadyrgali and Muragul Muratbekova and Adilet Yerkin and Nuray Toganas\
+    \ and Ayan Igali and Malika Ziyada and Aruzhan Burambekova and Jamaladdin Hasanov and Pakizar Shamoi},\n  year={2026},\n\
+    \  eprint={2609.39130},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2609.39130}\n}"
+  bibtex_source: https://arxiv.org/abs/2609.39130
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2609.39130
+  classification_evidence: Regression models trained on 2,000 color pairs rated by seven observers on a four-point
+    scale; adding COLIBRI fuzzy color-category features to RGB / HSI differences gives the best fit (LightGBM, R²
+    0.70).
+  subtopics:
+  - local-discrimination
+Conformally-Euclidean line element:
+  first_published: '2026-06-10'
+  date_source: https://arxiv.org/abs/2606.12588
+  bibtex: "@misc{arxiv260612588,\n  title={A conformally-Euclidean Line Element for evaluating color differences},\n\
+    \  author={Patrick De Visschere and Patrick Candry and Kristiaan Neyts},\n  year={2026},\n  eprint={2606.12588},\n\
+    \  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2606.12588}\n}"
+  bibtex_source: https://arxiv.org/abs/2606.12588
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2606.12588
+  classification_evidence: To simplify local color-discrimination geometry, scales a Euclidean line element by a
+    luminance-dependent factor and derives CIELAB-like perceptual coordinates; fits surface-color discrimination
+    datasets.
+  subtopics:
+  - local-discrimination
+V1 Fisher color metric:
+  first_published: '2026-03-25'
+  date_source: https://arxiv.org/abs/2603.24356
+  bibtex: "@misc{arxiv260324356,\n  title={A Metric for Three-Dimensional Color Discrimination Derived from V1 Population\
+    \ Fisher Information},\n  author={Michael Menke},\n  year={2026},\n  eprint={2603.24356},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2603.24356}\n}"
+  bibtex_source: https://arxiv.org/abs/2603.24356
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2603.24356
+  classification_evidence: To relate color-discrimination thresholds to neural encoding, derives a Riemannian metric
+    from adaptation, opponent channels and V1 population Fisher information; fits 17 parameters to four threshold
+    datasets covering 96 discrimination conditions.
+  subtopics:
+  - local-discrimination
+IPT-LCs:
+  first_published: '2026-08-07'
+  date_source: https://api.crossref.org/works/10.1364/oe.609373
+  bibtex: "@misc{doi101364oe609373,\n  title={Color difference characterization for stimuli with luminance beyond\
+    \ diffuse white},\n  author={Yuetong Shen and Minchen Wei},\n  year={2026},\n  doi={10.1364/oe.609373},\n  url={https://doi.org/10.1364/oe.609373}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1364/oe.609373
+  types:
+  - metric
+  classification_source: https://doi.org/10.1364/OE.609373
+  classification_evidence: To measure HDR highlight color differences, collects judgments for 980 pairs at 194–977
+    cd/m² under a 203 cd/m² D65 diffuse white and optimizes IPT into IPT-LCs; evaluates both highlight and below-white
+    stimuli.
+  subtopics:
+  - local-discrimination
+  - hdr-wcg
+EDOKS:
+  first_published: '2026-10-17'
+  date_source: https://api.crossref.org/works/10.1007/s44163-026-02424-4
+  bibtex: "@misc{doi101007s44163026024244,\n  title={A new image similarity metric for a perceptual and transparent\
+    \ geometric and chromatic assessment},\n  author={Antonio Di Marino and Vincenzo Bevilacqua and Emanuel Di Nardo\
+    \ and Angelo Ciaramella and Ivanoe De Falco and Giovanna Sannino},\n  year={2026},\n  doi={10.1007/s44163-026-02424-4},\n\
+    \  url={https://doi.org/10.1007/s44163-026-02424-4}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1007/s44163-026-02424-4
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/s44163-026-02424-4
+  classification_evidence: To separate texture and color errors, combines Earth Mover's Distance between clustered
+    Gabor-energy signatures with mean per-pixel Oklab distance; returns a similarity score and separate evidence
+    maps, evaluated on BAPPS judgments.
+FSIMc:
+  bibtex: "@misc{doi101109tip20112109730,\n  title={FSIM: A Feature Similarity Index for Image Quality Assessment},\n\
+    \  author={Lin Zhang and Lei Zhang and Xuanqin Mou and D. Zhang},\n  year={2011},\n  doi={10.1109/tip.2011.2109730},\n\
+    \  url={https://doi.org/10.1109/tip.2011.2109730}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2011.2109730
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2011.2109730
+  classification_evidence: Phase congruency and gradient magnitude similarity on luminance, plus a chrominance similarity
+    term in YIQ for the color version FSIMc.
+VSI:
+  bibtex: "@misc{doi101109tip20142346028,\n  title={VSI: A Visual Saliency-Induced Index for Perceptual Image Quality\
+    \ Assessment},\n  author={Lin Zhang and Ying Shen and Hongyu Li},\n  year={2014},\n  doi={10.1109/tip.2014.2346028},\n\
+    \  url={https://doi.org/10.1109/tip.2014.2346028}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2014.2346028
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2014.2346028
+  classification_evidence: Uses a visual saliency map both as a similarity feature and as the pooling weight, combined
+    with gradient and chrominance similarity in an opponent space.
+MDSI:
+  bibtex: "@misc{doi101109access20162604042,\n  title={Mean Deviation Similarity Index: Efficient and Reliable Full-Reference\
+    \ Image Quality Evaluator},\n  author={Hossein Ziaei Nafchi and Atena Shahkolaei and Rachid Hedjam and Mohamed\
+    \ Cheriet},\n  year={2016},\n  doi={10.1109/access.2016.2604042},\n  url={https://doi.org/10.1109/access.2016.2604042}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/access.2016.2604042
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/ACCESS.2016.2604042
+  classification_evidence: Gradient similarity plus a joint chromaticity similarity in a Gaussian color model, pooled
+    by deviation into one score (0 is perfect).
+QSSIM:
+  bibtex: "@misc{doi101109tip20112181522,\n  title={Quaternion Structural Similarity: A New Quality Index for Color\
+    \ Images},\n  author={Amir Kolaman and Orly Yadid-Pecht},\n  year={2012},\n  doi={10.1109/tip.2011.2181522},\n\
+    \  url={https://doi.org/10.1109/tip.2011.2181522}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2011.2181522
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2011.2181522
+  classification_evidence: Treats each RGB pixel as a quaternion so that SSIM-style luminance, contrast and structure
+    terms are computed jointly across color channels.
+PerSIM:
+  bibtex: "@misc{doi101109icip20157351087,\n  title={PerSIM: Multi-resolution image quality assessment in the perceptually\
+    \ uniform color domain},\n  author={Dogancan Temel and Ghassan AlRegib},\n  year={2015},\n  doi={10.1109/icip.2015.7351087},\n\
+    \  url={https://doi.org/10.1109/icip.2015.7351087}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/icip.2015.7351087
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/ICIP.2015.7351087
+  classification_evidence: Multi-resolution comparison of lightness and chroma channels in CIELAB with retina-inspired
+    filtering.
+CSV:
+  bibtex: "@misc{doi101016jimage201608008,\n  title={CSV: Image quality assessment based on color, structure, and\
+    \ visual system},\n  author={Dogancan Temel and Ghassan AlRegib},\n  year={2016},\n  doi={10.1016/j.image.2016.08.008},\n\
+    \  url={https://doi.org/10.1016/j.image.2016.08.008}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1016/j.image.2016.08.008
+  types:
+  - metric
+  classification_source: https://doi.org/10.1016/j.image.2016.08.008
+  classification_evidence: Combines CIEDE2000 differences, an Earth Mover's Distance between color-name descriptors,
+    normalized structure maps and retinal contrast-sensitivity maps, targeting perceived rather than absolute color
+    change.
+LPIPS:
+  types:
+  - metric
+  classification_source: https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_The_Unreasonable_Effectiveness_CVPR_2018_paper.html
+  classification_evidence: Weighted L2 distance between normalized deep features at the same spatial positions,
+    calibrated on human 2AFC judgments (BAPPS).
+PieAPP:
+  types:
+  - metric
+  classification_source: https://openaccess.thecvf.com/content_cvpr_2018/html/Prashnani_PieAPP_Perceptual_Image-Error_CVPR_2018_paper.html
+  classification_evidence: Learns a patch-wise perceptual error from pairwise preference probabilities and pools
+    it with learned weights.
+DeepSim:
+  bibtex: "@misc{doi101016jneucom201701054,\n  title={DeepSim: Deep similarity for image quality assessment},\n\
+    \  author={Fei Gao and Yi Wang and Panpeng Li and Min Tan and Jun Yu and Yani Zhu},\n  year={2017},\n  doi={10.1016/j.neucom.2017.01.054},\n\
+    \  url={https://doi.org/10.1016/j.neucom.2017.01.054}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1016/j.neucom.2017.01.054
+  types:
+  - metric
+  classification_source: https://doi.org/10.1016/j.neucom.2017.01.054
+  classification_evidence: Local similarity between pretrained CNN features at corresponding positions, pooled across
+    layers; compares mean, deviation and percentile pooling.
+MaD-DLS:
+  bibtex: "@misc{doi101109tmm20203037482,\n  title={MaD-DLS: Mean and Deviation of Deep and Local Similarity for\
+    \ Image Quality Assessment},\n  author={Kyohoon Sim and Jiachen Yang and Wen Lu and Xinbo Gao},\n  year={2021},\n\
+    \  doi={10.1109/tmm.2020.3037482},\n  url={https://doi.org/10.1109/tmm.2020.3037482}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tmm.2020.3037482
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TMM.2020.3037482
+  classification_evidence: Pools the mean and standard deviation of deep-feature and local similarity maps into
+    a quality score.
+Color histogram intersection:
+  bibtex: "@misc{doi101007bf00130487,\n  title={Color indexing},\n  author={Michael J. Swain and Dana H. Ballard},\n\
+    \  year={1991},\n  doi={10.1007/bf00130487},\n  url={https://doi.org/10.1007/bf00130487}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1007/bf00130487
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/bf00130487
+  classification_evidence: Overlap between two color histograms; the first widely used position-free color similarity,
+    sensitive to the choice of bins and bounded above.
+  subtopics:
+  - distribution
+Color moments:
+  first_published: '1995-03-23'
+  date_source: https://api.crossref.org/works/10.1117/12.205308
+  bibtex: "@misc{doi10111712205308,\n  title={Similarity of color images},\n  author={Markus A. Stricker and Markus\
+    \ Orengo},\n  year={1995},\n  doi={10.1117/12.205308},\n  url={https://doi.org/10.1117/12.205308}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.205308
+  types:
+  - metric
+  classification_source: https://doi.org/10.1117/12.205308
+  classification_evidence: Mean, standard deviation and skewness of each channel (nine numbers per image) compared
+    with a weighted L1 distance. Crude but almost immune to misalignment.
+  subtopics:
+  - distribution
+Quadratic-form histogram distance:
+  bibtex: "@misc{doi10110934391417,\n  title={Efficient color histogram indexing for quadratic form distance functions},\n\
+    \  author={J. Hafner and H.S. Sawhney and W. Equitz and M. Flickner and W. Niblack},\n  year={1995},\n  doi={10.1109/34.391417},\n\
+    \  url={https://doi.org/10.1109/34.391417}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/34.391417
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/34.391417
+  classification_evidence: The QBIC histogram distance, with cross-bin color-similarity weights that soften bin-boundary
+    effects; the paper adds cheap lower bounds to prefilter databases before computing it.
+  subtopics:
+  - distribution
+Color coherence vectors:
+  bibtex: "@misc{doi101145244130244148,\n  title={Comparing images using color coherence vectors},\n  author={Greg\
+    \ Pass and Ramin Zabih and Justin Miller},\n  year={1996},\n  doi={10.1145/244130.244148},\n  url={https://doi.org/10.1145/244130.244148}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1145/244130.244148
+  types:
+  - metric
+  classification_source: https://doi.org/10.1145/244130.244148
+  classification_evidence: Splits each color bin into pixels that belong to large connected regions and scattered
+    pixels, then compares both histograms.
+  subtopics:
+  - distribution
+Color correlogram:
+  bibtex: "@misc{doi101109cvpr1997609412,\n  title={Image indexing using color correlograms},\n  author={Jing Huang\
+    \ and S.R. Kumar and M. Mitra and Wei-Jing Zhu and R. Zabih},\n  year={None},\n  doi={10.1109/cvpr.1997.609412},\n\
+    \  url={https://doi.org/10.1109/cvpr.1997.609412}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/cvpr.1997.609412
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/cvpr.1997.609412
+  classification_evidence: Probability that a pixel at distance k from a color-i pixel has color j; the experiments
+    use the autocorrelogram (i = j), adding spatial color correlation to histograms.
+  subtopics:
+  - distribution
+Earth Mover's Distance:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1023/a:1026543900054
+  classification_evidence: Minimum cost of moving one color distribution (histogram or signature) onto the other;
+    in CIELAB it reads as the average color difference that must be moved.
+  subtopics:
+  - distribution
+  bibtex: "@misc{doi101023a1026543900054,\n  title={The Earth Mover's Distance as a Metric for Image Retrieval},\n\
+    \  author={Yossi Rubner and Carlo Tomasi and Leonidas J. Guibas},\n  year={2000},\n  doi={10.1023/a:1026543900054},\n\
+    \  url={https://doi.org/10.1023/a:1026543900054}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1023/a:1026543900054
+MPEG-7 color layout:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/76.927424
+  classification_evidence: Shrinks the image to an 8×8 grid of mean YCbCr colors, takes the DCT and compares a few
+    low-frequency coefficients (6 for Y, 3 each for Cb and Cr).
+  subtopics:
+  - distribution
+  bibtex: "@misc{doi10110976927424,\n  title={Color and texture descriptors},\n  author={B.S. Manjunath and J.-R.\
+    \ Ohm and V.V. Vasudevan and A. Yamada},\n  year={2001},\n  doi={10.1109/76.927424},\n  url={https://doi.org/10.1109/76.927424}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/76.927424
+Colorfulness:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1117/12.477378
+  classification_evidence: One number from the mean and standard deviation of two opponent channels, fitted to colorfulness
+    ratings. The ratio between two images tracks overall saturation changes.
+  subtopics:
+  - distribution
+  first_published: '2003-06-12'
+  date_source: https://api.crossref.org/works/10.1117/12.477378
+  bibtex: "@misc{doi10111712477378,\n  title={Measuring colorfulness in natural images},\n  author={David Hasler\
+    \ and Sabine E. Suesstrunk},\n  year={2003},\n  doi={10.1117/12.477378},\n  url={https://doi.org/10.1117/12.477378}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.477378
+Histogram intersection for image similarity:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1002/col.20122
+  classification_evidence: Tests histogram intersection in several color spaces against visual similarity judgments;
+    it is the histogram baseline (Lee05) in the SPCD and MS-SWD papers.
+  subtopics:
+  - distribution
+  first_published: '2005-06-21'
+  date_source: https://api.crossref.org/works/10.1002/col.20122
+  bibtex: "@misc{doi101002col20122,\n  title={Evaluation of image similarity by histogram intersection},\n  author={S.\
+    \ M. Lee and J. H. Xin and S. Westland},\n  year={2005},\n  doi={10.1002/col.20122},\n  url={https://doi.org/10.1002/col.20122}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.20122
+Sliced Wasserstein distance:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/978-3-642-24785-9_37
+  classification_evidence: Projects the 3-D color distributions onto random directions, sorts each 1-D projection
+    and averages the 1-D Wasserstein distances. Same idea as EMD, far cheaper.
+  subtopics:
+  - distribution
+  bibtex: "@misc{doi101007978364224785937,\n  title={Wasserstein Barycenter and Its Application to Texture Mixing},\n\
+    \  author={Julien Rabin and Gabriel Peyré and Julie Delon and Marc Bernot},\n  year={2012},\n  doi={10.1007/978-3-642-24785-9_37},\n\
+    \  url={https://doi.org/10.1007/978-3-642-24785-9_37}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1007/978-3-642-24785-9_37
+Bidirectional similarity (BDS):
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/CVPR.2008.4587842
+  classification_evidence: Every patch of each image must have a close match somewhere in the other (completeness
+    and coherence); a standard measure in image retargeting.
+  subtopics:
+  - distribution
+  bibtex: "@misc{doi101109cvpr20084587842,\n  title={Summarizing visual data using bidirectional similarity},\n\
+    \  author={Denis Simakov and Yaron Caspi and Eli Shechtman and Michal Irani},\n  year={2008},\n  doi={10.1109/cvpr.2008.4587842},\n\
+    \  url={https://doi.org/10.1109/cvpr.2008.4587842}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/cvpr.2008.4587842
+CW-SSIM:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2009.2025923
+  classification_evidence: SSIM on complex steerable-pyramid coefficients, where a small translation only rotates
+    the phase; tolerant to shifts that are small relative to the filter size.
+  subtopics:
+  - distribution
+  bibtex: "@misc{doi101109tip20092025923,\n  title={Complex Wavelet Structural Similarity: A New Image Similarity\
+    \ Index},\n  author={M.P. Sampat and Zhou Wang and S. Gupta and A.C. Bovik and M.K. Markey},\n  year={2009},\n\
+    \  doi={10.1109/tip.2009.2025923},\n  url={https://doi.org/10.1109/tip.2009.2025923}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2009.2025923
+STSIM:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/tip.2013.2251645
+  classification_evidence: Compares a small set of steerable-subband statistics globally or in sliding windows,
+    explicitly allowing large point-by-point deviations between textures.
+  subtopics:
+  - distribution
+  bibtex: "@misc{doi101109tip20132251645,\n  title={Structural Texture Similarity Metrics for Image Analysis and\
+    \ Retrieval},\n  author={Jana Zujovic and T. N. Pappas and D. L. Neuhoff},\n  year={2013},\n  doi={10.1109/tip.2013.2251645},\n\
+    \  url={https://doi.org/10.1109/tip.2013.2251645}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2013.2251645
+GPDM:
+  first_published: '2022-03-22'
+  date_source: https://arxiv.org/abs/2203.11862
+  bibtex: "@misc{arxiv220311862,\n  title={Generating natural images with direct Patch Distributions Matching},\n\
+    \  author={Ariel Elnekave and Yair Weiss},\n  year={2022},\n  eprint={2203.11862},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2203.11862}\n}"
+  bibtex_source: https://arxiv.org/abs/2203.11862
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2203.11862
+  classification_evidence: A generative method whose loss is the sliced Wasserstein distance between multi-scale
+    RGB patch distributions; usable as a position-free image distance.
+  subtopics:
+  - distribution
+CD-Net (SPCD):
+  types:
+  - metric
+  - benchmark
+  classification_source: https://doi.org/10.1109/TPAMI.2023.3262424
+  classification_evidence: Builds SPCD (30,000 rated pairs; 10,000 are shots of the same scene by six phones, only
+    globally registered, the rest aligned edits) and trains a lightweight color-difference network on it.
+  subtopics:
+  - photographic-color
+  datasets:
+  - SPCD
+  dataset_source: https://github.com/hellooks/CDNet
+  dataset_evidence: 'Explicit association with SPCD: author resource release, benchmark or cited evaluation; see
+    the metric and dataset source descriptions.'
+  bibtex: "@misc{doi101109tpami20233262424,\n  title={Measuring Perceptual Color Differences of Smartphone Photographs},\n\
+    \  author={Zhihua Wang and Keshuo Xu and Yang Yang and Jianlei Dong and Shuhang Gu and Lihao Xu and Yuming Fang\
+    \ and Kede Ma},\n  year={2023},\n  doi={10.1109/tpami.2023.3262424},\n  url={https://doi.org/10.1109/tpami.2023.3262424}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/tpami.2023.3262424
+CD-Flow:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/CVPR52729.2023.02130
+  classification_evidence: Maps images to multi-scale features with a normalizing flow and takes the Euclidean distance;
+    it learns to rely on coarse scales, which tolerate small geometric distortions.
+  subtopics:
+  - photographic-color
+  datasets:
+  - SPCD
+  dataset_source: https://github.com/haoychen3/CD-Flow
+  dataset_evidence: 'Explicit association with SPCD: author resource release, benchmark or cited evaluation; see
+    the metric and dataset source descriptions.'
+  bibtex: "@misc{doi101109cvpr52729202302130,\n  title={Learning a Deep Color Difference Metric for Photographic\
+    \ Images},\n  author={Haoyu Chen and Zhihua Wang and Yang Yang and Qilin Sun and Kede Ma},\n  year={2023},\n\
+    \  doi={10.1109/cvpr52729.2023.02130},\n  url={https://doi.org/10.1109/cvpr52729.2023.02130}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/cvpr52729.2023.02130
+CD-iNet:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/s11263-024-02087-7
+  classification_evidence: An invertible network learns a color coordinate transform in which Euclidean distance
+    is proportional to perceived color difference, giving local difference maps; reported robust to geometric distortions.
+  subtopics:
+  - photographic-color
+  datasets:
+  - SPCD
+  dataset_source: https://github.com/hellooks/CD-iNet
+  dataset_evidence: 'Explicit association with SPCD: author resource release, benchmark or cited evaluation; see
+    the metric and dataset source descriptions.'
+  first_published: '2024-07-12'
+  date_source: https://api.crossref.org/works/10.1007/s11263-024-02087-7
+  bibtex: "@misc{doi101007s11263024020877,\n  title={CD-iNet: Deep Invertible Network for Perceptual Image Color\
+    \ Difference Measurement},\n  author={Zhihua Wang and Keshuo Xu and Keyan Ding and Qiuping Jiang and Yifan Zuo\
+    \ and Zhangkai Ni and Yuming Fang},\n  year={2024},\n  doi={10.1007/s11263-024-02087-7},\n  url={https://doi.org/10.1007/s11263-024-02087-7}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1007/s11263-024-02087-7
+MS-SWD:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1007/978-3-031-73668-1_25
+  classification_evidence: Training-free. Sliced Wasserstein distance between the distributions of 11×11 CIELAB
+    patches over a 5-level pyramid; sorting the projections discards position, so no alignment is needed.
+  subtopics:
+  - photographic-color
+  datasets:
+  - SPCD
+  dataset_source: https://github.com/real-hjq/MS-SWD
+  dataset_evidence: 'Explicit association with SPCD: author resource release, benchmark or cited evaluation; see
+    the metric and dataset source descriptions.'
+  first_published: '2024-12-01'
+  date_source: https://api.crossref.org/works/10.1007/978-3-031-73668-1_25
+  bibtex: "@misc{doi101007978303173668125,\n  title={Multiscale Sliced Wasserstein Distances as Perceptual Color\
+    \ Difference Measures},\n  author={Jiaqi He and Zhihua Wang and Leon Wang and Tsein-I Liu and Yuming Fang and\
+    \ Qilin Sun and Kede Ma},\n  year={2024},\n  doi={10.1007/978-3-031-73668-1_25},\n  url={https://doi.org/10.1007/978-3-031-73668-1_25}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1007/978-3-031-73668-1_25
+CD-Attention:
+  types:
+  - metric
+  classification_source: https://doi.org/10.3390/app15052704
+  classification_evidence: To combine local color cues with image context, uses ViT features to guide CNN features
+    through deformable attention, then fuses high- and low-frequency score branches; evaluates on SPCD, including
+    its non-aligned subset.
+  subtopics:
+  - photographic-color
+  first_published: '2025-03-03'
+  date_source: https://api.crossref.org/works/10.3390/app15052704
+  bibtex: "@misc{doi103390app15052704,\n  title={Attention-Based Color Difference Perception for Photographic Images},\n\
+    \  author={Hua Qiang and Xuande Zhang and Jinliang Hou},\n  year={2025},\n  doi={10.3390/app15052704},\n  url={https://doi.org/10.3390/app15052704}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.3390/app15052704
+Skin-tone CD:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/VCIP63160.2024.10849890
+  classification_evidence: Large portrait skin-tone color-difference data set (40k triplets, 160k judgments) and
+    a deep skin-tone color-difference metric trained on it.
+  subtopics:
+  - photographic-color
+  - regional-color
+  first_published: '2024-12-08'
+  date_source: https://api.crossref.org/works/10.1109/vcip63160.2024.10849890
+  bibtex: "@misc{doi101109vcip63160202410849890,\n  title={Perceptual Skin Tone Color Difference Measurement for\
+    \ Portrait Photography},\n  author={Shiqi Gao and Huiyu Duan and Qihang Xu and Jia Wang and Xiongkuo Min and\
+    \ Guangtao Zhai and Patrick Le Callet},\n  year={2024},\n  doi={10.1109/vcip63160.2024.10849890},\n  url={https://doi.org/10.1109/vcip63160.2024.10849890}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/vcip63160.2024.10849890
+SDR–HDR Siamese CD:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/ISCAS58744.2024.10558454
+  classification_evidence: Siamese network (color-space conversion, feature extraction, color-difference head) trained
+    on 504 SDR vs SDR-derived HDR image pairs.
+  subtopics:
+  - photographic-color
+  - hdr-wcg
+  first_published: '2024-05-19'
+  date_source: https://api.crossref.org/works/10.1109/iscas58744.2024.10558454
+  bibtex: "@misc{doi101109iscas58744202410558454,\n  title={Calculating Color Differences of Images via Siamese\
+    \ Neural Network},\n  author={Yixuan Gao and Xiongkuo Min and Xiaohong Liu and Lei Sun and Yonglin Luo and Zuowei\
+    \ Cao and Guangtao Zhai},\n  year={2024},\n  doi={10.1109/iscas58744.2024.10558454},\n  url={https://doi.org/10.1109/iscas58744.2024.10558454}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/iscas58744.2024.10558454
+Reproduction difference model:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1002/col.22969
+  classification_evidence: Whole-image model of the visual difference between gamut-mapped reproductions that depends
+    on the output gamut and image content; predicts better than mean ΔE.
+  subtopics:
+  - photographic-color
+  first_published: '2025-02-06'
+  date_source: https://api.crossref.org/works/10.1002/col.22969
+  bibtex: "@misc{doi101002col22969,\n  title={Towards a Model of Color Reproduction Difference},\n  author={Gregory\
+    \ High and Peter Nussbaum and Phil Green},\n  year={2025},\n  doi={10.1002/col.22969},\n  url={https://doi.org/10.1002/col.22969}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.22969
+CD-Reasoning:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2024.3522802
+  classification_evidence: Fine-tunes a multimodal LLM on M-SPCD (SPCD with text descriptions of seven attributes
+    such as white balance, contrast, brightness and color) to output a score plus an explanation.
+  subtopics:
+  - photographic-color
+  - text-conditioned
+  datasets:
+  - SPCD
+  dataset_source: https://github.com/LongYu-LY/CD-Reasoning
+  dataset_evidence: 'Explicit association with SPCD: author resource release, benchmark or cited evaluation; see
+    the metric and dataset source descriptions.'
+  bibtex: "@misc{doi101109tip20243522802,\n  title={Harnessing Multi-Modal Large Language Models for Measuring and\
+    \ Interpreting Color Differences},\n  author={Zhihua Wang and Yu Long and Qiuping Jiang and Chao Huang and Xiaochun\
+    \ Cao},\n  year={2026},\n  doi={10.1109/tip.2024.3522802},\n  url={https://doi.org/10.1109/tip.2024.3522802}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2024.3522802
+Photo CD (Niu 2026):
+  types:
+  - metric
+  classification_source: https://doi.org/10.1117/12.3117003
+  classification_evidence: Deep color-difference model trained with target-ranked contrastive learning so that predicted
+    differences keep perceptual continuity and order.
+  subtopics:
+  - photographic-color
+  first_published: '2026-07-02'
+  date_source: https://api.crossref.org/works/10.1117/12.3117003
+  bibtex: "@misc{doi101117123117003,\n  title={Perceptual color difference measurement for photographic images},\n\
+    \  author={Ruiying Niu and Jun Zhang},\n  year={2026},\n  doi={10.1117/12.3117003},\n  url={https://doi.org/10.1117/12.3117003}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.3117003
+Tone style scorer (ICTone):
+  first_published: '2026-04-17'
+  date_source: https://arxiv.org/abs/2604.16114
+  bibtex: "@misc{arxiv260416114,\n  title={Towards In-Context Tone Style Transfer with A Large-Scale Triplet Dataset},\n\
+    \  author={Yuhai Deng and Huimin She and Wei Shen and Meng Li and Ruoxi Wu and Lunxi Yuan and Xiang Li},\n \
+    \ year={2026},\n  eprint={2604.16114},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2604.16114}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2604.16114
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2604.16114
+  classification_evidence: A learned tone-style embedding (contrastive pre-training, then 20k human rankings) whose
+    cosine similarity says whether a result matches the tone of a reference with different content.
+  subtopics:
+  - photographic-color
+  - style-similarity
+ECC alignment:
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1109/TPAMI.2008.113
+  classification_evidence: Estimates a parametric warp by maximizing a correlation coefficient that is invariant
+    to global brightness and contrast, the registration step behind several benchmarks.
+  subtopics:
+  - alignment-evaluation
+  bibtex: "@misc{doi101109tpami2008113,\n  title={Parametric Image Alignment Using Enhanced Correlation Coefficient\
+    \ Maximization},\n  author={G.D. Evangelidis and E.Z. Psarakis},\n  year={2008},\n  doi={10.1109/tpami.2008.113},\n\
+    \  url={https://doi.org/10.1109/tpami.2008.113}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tpami.2008.113
+RealSR protocol:
+  first_published: '2019-04-01'
+  date_source: https://arxiv.org/abs/1904.00523
+  bibtex: "@misc{arxiv190400523,\n  title={Toward Real-World Single Image Super-Resolution: A New Benchmark and\
+    \ A New Model},\n  author={Jianrui Cai and Hui Zeng and Hongwei Yong and Zisheng Cao and Lei Zhang},\n  year={2019},\n\
+    \  eprint={1904.00523},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/1904.00523}\n}"
+  bibtex_source: https://arxiv.org/abs/1904.00523
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/1904.00523
+  classification_evidence: Captures LR / HR pairs by changing focal length, registers them iteratively with mean
+    / std luminance adjustment, then computes PSNR / SSIM on the Y channel.
+  subtopics:
+  - alignment-evaluation
+PyNET protocol:
+  first_published: '2020-02-13'
+  date_source: https://arxiv.org/abs/2002.05509
+  bibtex: "@misc{arxiv200205509,\n  title={Replacing Mobile Camera ISP with a Single Deep Learning Model},\n  author={Andrey\
+    \ Ignatov and Luc Van Gool and Radu Timofte},\n  year={2020},\n  eprint={2002.05509},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2002.05509}\n}"
+  bibtex_source: https://arxiv.org/abs/2002.05509
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/2002.05509
+  classification_evidence: SIFT + RANSAC global alignment of phone RAW and DSLR photos, then a small shift / rotation
+    search per 448×448 patch; patches with cross-correlation below 0.9 are discarded.
+  subtopics:
+  - alignment-evaluation
+AIM 2020 ISP protocol:
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/2011.04994
+  classification_evidence: Fidelity track scored by PSNR / SSIM on roughly aligned ZRR patches, perceptual track
+    by mean opinion scores.
+  subtopics:
+  - alignment-evaluation
+DRealSR protocol:
+  first_published: '2020-08-05'
+  date_source: https://arxiv.org/abs/2008.01928
+  bibtex: "@misc{arxiv200801928,\n  title={Component Divide-and-Conquer for Real-World Image Super-Resolution},\n\
+    \  author={Pengxu Wei and Ziwei Xie and Hannan Lu and Zongyuan Zhan and Qixiang Ye and Wangmeng Zuo and Liang\
+    \ Lin},\n  year={2020},\n  eprint={2008.01928},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2008.01928}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2008.01928
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/2008.01928
+  classification_evidence: Five-DSLR multi-focal-length SR benchmark; SIFT then iterative patch registration with
+    brightness matching and manual checks; PSNR on Y, SSIM / LPIPS on RGB.
+  subtopics:
+  - alignment-evaluation
+RealBlur protocol:
+  types:
+  - protocol
+  classification_source: http://cg.postech.ac.kr/research/RealBlur/
+  classification_evidence: Evaluation script aligns each result to the ground truth with an ECC homography, scales
+    intensity and masks invalid borders before PSNR / SSIM.
+  subtopics:
+  - alignment-evaluation
+MAI 2021 ISP protocol:
+  first_published: '2021-05-17'
+  date_source: https://arxiv.org/abs/2105.07809
+  bibtex: "@misc{arxiv210507809,\n  title={Learned Smartphone ISP on Mobile NPUs with Deep Learning, Mobile AI 2021\
+    \ Challenge: Report},\n  author={Andrey Ignatov and Cheng-Ming Chiang and Hsien-Kai Kuo and Anastasia Sycheva\
+    \ and Radu Timofte and Min-Hung Chen and Man-Yu Lee and Yu-Syuan Xu and Yu Tseng and Shusong Xu and Jin Guo\
+    \ and Chao-Hung Chen and Ming-Chun Hsyu and Wen-Chia Tsai and Chao-Wei Chen and Grigory Malivenko and Minsu\
+    \ Kwon and Myungje Lee and Jaeyoon Yoo and Changbeom Kang and Shinjo Wang and Zheng Shaolong and Hao Dejun and\
+    \ Xie Fen and Feng Zhuang and Yipeng Ma and Jingyang Peng and Tao Wang and Fenglong Song and Chih-Chung Hsu\
+    \ and Kwan-Lin Chen and Mei-Hsuang Wu and Vishal Chudasama and Kalpesh Prajapati and Heena Patel and Anjali\
+    \ Sarvaiya and Kishor Upla and Kiran Raja and Raghavendra Ramachandra and Christoph Busch and Etienne de Stoutz},\n\
+    \  year={2021},\n  eprint={2105.07809},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2105.07809}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2105.07809
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/2105.07809
+  classification_evidence: Phone RAW and Fujifilm sRGB are aligned with a dense correspondence network before PSNR
+    / SSIM fidelity scoring and runtime measurement on NPUs.
+  subtopics:
+  - alignment-evaluation
+Deep Burst SR protocol:
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1109/CVPR46437.2021.00909
+  classification_evidence: Aligns the output to the ground truth with PWC-Net optical flow, fits a 3×3 color matrix
+    on Gaussian-smoothed images, masks invalid pixels, then computes PSNR / SSIM / LPIPS.
+  subtopics:
+  - alignment-evaluation
+  bibtex: "@misc{doi101109cvpr46437202100909,\n  title={Deep Burst Super-Resolution},\n  author={Goutam Bhat and\
+    \ Martin Danelljan and Luc Van Gool and Radu Timofte},\n  year={2021},\n  doi={10.1109/cvpr46437.2021.00909},\n\
+    \  url={https://doi.org/10.1109/cvpr46437.2021.00909}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/cvpr46437.2021.00909
+NTIRE 2021 Burst SR protocol:
+  first_published: '2021-06-07'
+  date_source: https://arxiv.org/abs/2106.03839
+  bibtex: "@misc{arxiv210603839,\n  title={NTIRE 2021 Challenge on Burst Super-Resolution: Methods and Results},\n\
+    \  author={Goutam Bhat and Martin Danelljan and Radu Timofte and Kazutoshi Akita and Wooyeong Cho and Haoqiang\
+    \ Fan and Lanpeng Jia and Daeshik Kim and Bruno Lecouat and Youwei Li and Shuaicheng Liu and Ziluan Liu and\
+    \ Ziwei Luo and Takahiro Maeda and Julien Mairal and Christian Micheloni and Xuan Mo and Takeru Oba and Pavel\
+    \ Ostyakov and Jean Ponce and Sanghyeok Son and Jian Sun and Norimichi Ukita and Rao Muhammad Umer and Youliang\
+    \ Yan and Lei Yu and Magauiya Zhussip and Xueyi Zou},\n  year={2021},\n  eprint={2106.03839},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2106.03839}\n}"
+  bibtex_source: https://arxiv.org/abs/2106.03839
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/2106.03839
+  classification_evidence: The real-data track uses the aligned, color-corrected PSNR / SSIM / LPIPS of Deep Burst
+    SR.
+  subtopics:
+  - alignment-evaluation
+LiteISPNet protocol:
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1109/ICCV48922.2021.00431
+  classification_evidence: Aligns outputs to the target geometrically only, without color correction, and also reports
+    the unaligned numbers.
+  subtopics:
+  - alignment-evaluation
+  bibtex: "@misc{doi101109iccv48922202100431,\n  title={Learning RAW-to-sRGB Mappings with Inaccurately Aligned\
+    \ Supervision},\n  author={Zhilu Zhang and Haolin Wang and Ming Liu and Ruohao Wang and Jiawei Zhang and Wangmeng\
+    \ Zuo},\n  year={2021},\n  doi={10.1109/iccv48922.2021.00431},\n  url={https://doi.org/10.1109/iccv48922.2021.00431}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/iccv48922.2021.00431
+BIPNet protocol:
+  first_published: '2021-10-07'
+  date_source: https://arxiv.org/abs/2110.03680
+  bibtex: "@misc{arxiv211003680,\n  title={Burst Image Restoration and Enhancement},\n  author={Akshay Dudhane and\
+    \ Syed Waqas Zamir and Salman Khan and Fahad Shahbaz Khan and Ming-Hsuan Yang},\n  year={2021},\n  eprint={2110.03680},\n\
+    \  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2110.03680}\n}"
+  bibtex_source: https://arxiv.org/abs/2110.03680
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/2110.03680
+  classification_evidence: Follows the BurstSR real-data protocol (flow alignment, color correction, masking) for
+    burst super-resolution, plus standard metrics for denoising and low-light enhancement.
+  subtopics:
+  - alignment-evaluation
+NTIRE 2022 Burst SR protocol:
+  types:
+  - protocol
+  classification_source: https://openaccess.thecvf.com/content/CVPR2022W/NTIRE/html/Bhat_NTIRE_2022_Burst_Super-Resolution_Challenge_CVPRW_2022_paper.html
+  classification_evidence: Drops the aligned, color-corrected metric for the real track and ranks methods by human
+    evaluation, because that metric favors methods trained with the same alignment loss.
+  subtopics:
+  - alignment-evaluation
+SelfDZSR protocol:
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/2203.01325
+  classification_evidence: Matches the color and brightness of the ground truth to the input, warps it to the input,
+    then computes full-reference metrics.
+  subtopics:
+  - alignment-evaluation
+cPSNR (PROBA-V):
+  types:
+  - protocol
+  classification_source: https://arxiv.org/abs/2002.06460
+  classification_evidence: Clear-pixel PSNR from the PROBA-V challenge, which crops borders, takes the best of 49
+    integer shifts and removes a brightness bias before scoring.
+  subtopics:
+  - alignment-evaluation
+Seam-side color difference (stitching):
+  types:
+  - protocol
+  classification_source: https://doi.org/10.3390/s25030732
+  classification_evidence: Besides PSNR / SSIM in overlaps, scores color consistency by comparing mean colors of
+    thin strips on both sides of the seam, an average-then-compare measure that survives parallax.
+  subtopics:
+  - alignment-evaluation
+  first_published: '2025-01-25'
+  date_source: https://api.crossref.org/works/10.3390/s25030732
+  bibtex: "@misc{doi103390s25030732,\n  title={Parallax-Tolerant Weakly-Supervised Pixel-Wise Deep Color Correction\
+    \ for Image Stitching of Pinhole Camera Arrays},\n  author={Yanzheng Zhang and Kun Gao and Zhijia Yang and Chenrui\
+    \ Li and Mingfeng Cai and Yuexin Tian and Haobo Cheng and Zhenyu Zhu},\n  year={2025},\n  doi={10.3390/s25030732},\n\
+    \  url={https://doi.org/10.3390/s25030732}\n}"
+  bibtex_source: https://api.crossref.org/works/10.3390/s25030732
+CameraVDP:
+  types:
+  - protocol
+  classification_source: https://doi.org/10.1145/3757377.3763825
+  classification_evidence: Photographs a display, corrects the camera's geometry, MTF, vignetting and color (one-off
+    spectroradiometer calibration), then runs a visual difference predictor with confidence intervals.
+  subtopics:
+  - alignment-evaluation
+  first_published: '2025-12-14'
+  date_source: https://api.crossref.org/works/10.1145/3757377.3763825
+  bibtex: "@misc{doi10114537573773763825,\n  title={CameraVDP: Perceptual Display Assessment with Uncertainty Estimation\
+    \ via Camera and Visual Difference Prediction},\n  author={Yancheng Cai and Robert Wanat and Rafał K. Mantiuk},\n\
+    \  year={2025},\n  doi={10.1145/3757377.3763825},\n  url={https://doi.org/10.1145/3757377.3763825}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1145/3757377.3763825
+S-CIELAB:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1889/1.1985127
+  classification_evidence: Converts to an opponent space, blurs each channel with its own contrast-sensitivity filter,
+    converts back and computes per-pixel ΔE; needs viewing distance in pixels per degree.
+  subtopics:
+  - spatial-visibility
+  first_published: '2012-06-18'
+  date_source: https://api.crossref.org/works/10.1889/1.1985127
+  bibtex: "@misc{doi10188911985127,\n  title={A spatial extension of CIELAB for digital color‐image reproduction},\n\
+    \  author={X. Zhang and B. A. Wandell},\n  year={1997},\n  doi={10.1889/1.1985127},\n  url={https://doi.org/10.1889/1.1985127}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1889/1.1985127
+CID:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2012.2216279
+  classification_evidence: Normalize, extract lightness / chroma / hue / structure features, combine into an image-difference
+    score with interpretable terms; tuned on gamut-mapped images.
+  subtopics:
+  - spatial-visibility
+  bibtex: "@misc{doi101109tip20122216279,\n  title={Image-Difference Prediction: From Grayscale to Color},\n  author={Ingmar\
+    \ Lissner and Jens Preiss and Philipp Urban and Matthias Scheller Lichtenauer and Peter Zolliker},\n  year={2013},\n\
+    \  doi={10.1109/tip.2012.2216279},\n  url={https://doi.org/10.1109/tip.2012.2216279}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2012.2216279
+iCID:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TIP.2014.2302684
+  classification_evidence: Improved CID that can be used as an optimization target for gamut mapping without artifacts,
+    while predicting subjective data better than CID.
+  subtopics:
+  - spatial-visibility
+  bibtex: "@misc{doi101109tip20142302684,\n  title={Color-Image Quality Assessment: From Prediction to Optimization},\n\
+    \  author={Jens Preiss and Felipe Fernandes and Philipp Urban},\n  year={2014},\n  doi={10.1109/tip.2014.2302684},\n\
+    \  url={https://doi.org/10.1109/tip.2014.2302684}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tip.2014.2302684
+MS-iCID:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1117/12.2078879
+  classification_evidence: Multi-scale version of iCID evaluated against subjective image-difference data.
+  subtopics:
+  - spatial-visibility
+  first_published: '2015-02-08'
+  date_source: https://api.crossref.org/works/10.1117/12.2078879
+  bibtex: "@misc{doi101117122078879,\n  title={Evaluating the multi-scale iCID metric},\n  author={Steven Le Moan\
+    \ and Jens Preiss and Philipp Urban},\n  year={2015},\n  doi={10.1117/12.2078879},\n  url={https://doi.org/10.1117/12.2078879}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1117/12.2078879
+FLIP:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1145/3406183
+  classification_evidence: Error map approximating what a viewer sees when flipping between two images; CSF-filtered
+    HyAB color pipeline combined with an edge / point feature pipeline.
+  subtopics:
+  - spatial-visibility
+HDR-FLIP:
+  types:
+  - metric
+  classification_source: https://doi.org/10.2312/egs.20211015
+  classification_evidence: Extends FLIP to HDR images by tone mapping over a range of exposures and taking the maximum
+    LDR-FLIP error per pixel.
+  subtopics:
+  - spatial-visibility
+  - hdr-wcg
+HDR-VDP-2:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1145/2010324.1964935
+  classification_evidence: Visual model of optics, photoreceptors, contrast sensitivity and masking that predicts
+    visibility maps and quality for any luminance range, from absolute photometric input.
+  subtopics:
+  - spatial-visibility
+  - hdr-wcg
+HDR-VDP-3:
+  types:
+  - metric
+  classification_source: https://arxiv.org/abs/2304.13625
+  classification_evidence: Three tasks in one model, quality in JOD, visible-difference probability maps and contrast-distortion
+    (loss / enhancement) maps, from display-calibrated input.
+  subtopics:
+  - spatial-visibility
+  - hdr-wcg
+ColorVideoVDP:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1145/3658144
+  classification_evidence: Full-reference metric built on a chromatic spatio-temporal CSF (castleCSF) and cross-channel
+    masking; outputs a JOD score and per-pixel distortion maps for a given display.
+  subtopics:
+  - spatial-visibility
+  first_published: '2024-07-19'
+  date_source: https://api.crossref.org/works/10.1145/3658144
+  bibtex: "@misc{doi1011453658144,\n  title={ColorVideoVDP: A visual difference predictor for image, video and display\
+    \ distortions},\n  author={Rafal K. Mantiuk and Param Hanji and Maliha Ashraf and Yuta Asano and Alexandre Chapiro},\n\
+    \  year={2024},\n  doi={10.1145/3658144},\n  url={https://doi.org/10.1145/3658144}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1145/3658144
+ColorVideoVDP-ML:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/ICMEW68306.2025.11152234
+  classification_evidence: Replaces the hand-designed pooling of ColorVideoVDP with a neural regressor for image
+    and video quality prediction.
+  subtopics:
+  - spatial-visibility
+  first_published: '2025-06-30'
+  date_source: https://api.crossref.org/works/10.1109/icmew68306.2025.11152234
+  bibtex: "@misc{doi101109icmew68306202511152234,\n  title={ColorVideoVDP-ML: Visual Difference Predictor with a\
+    \ neural regressor for image and video quality prediction},\n  author={Dounia Hammou and Fei Yin and Rafał K.\
+    \ Mantiuk},\n  year={2025},\n  doi={10.1109/icmew68306.2025.11152234},\n  url={https://doi.org/10.1109/icmew68306.2025.11152234}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/icmew68306.2025.11152234
+CD-IQA (Temel 2014):
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/GlobalSIP.2014.7032265
+  classification_evidence: Studies how per-pixel color-difference equations perform as full-reference quality estimators
+    and how to pool them.
+  subtopics:
+  - spatial-visibility
+  bibtex: "@misc{doi101109globalsip20147032265,\n  title={Image quality assessment and color difference},\n  author={Dogancan\
+    \ Temel and Ghassan AlRegib},\n  year={2014},\n  doi={10.1109/globalsip.2014.7032265},\n  url={https://doi.org/10.1109/globalsip.2014.7032265}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1109/globalsip.2014.7032265
+Color-difference model evaluation review:
+  types:
+  - survey
+  classification_source: https://arxiv.org/abs/2601.13402
+  classification_evidence: To compare predicted and measured discrimination ellipsoids without arbitrary directional
+    sampling, integrates model-evaluation measures over complete ellipsoids; analyzes coordinate invariance, scale
+    optimization and differences between STRESS, gamma-based and geometric measures.
+Empirical 3D color metric field:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.1167/jov.26.9.3
+  classification_evidence: To map local discrimination across three-dimensional sRGB space, measures eight observers
+    at 35 reference colors along seven orientations, fits minimum-volume ellipsoids and interpolates their positive-definite
+    matrices; compares local anisotropy with CIEDE2000.
+  first_published: '2026-09-01'
+  date_source: https://api.crossref.org/works/10.1167/jov.26.9.3
+  bibtex: "@misc{doi101167jov2693,\n  title={An empirical three-dimensional metric field for color space},\n  author={Jan\
+    \ J. Koenderink and Andrea J. van Doorn and Doris I. Braun and Karl R. Gegenfurtner},\n  year={2026},\n  doi={10.1167/jov.26.9.3},\n\
+    \  url={https://doi.org/10.1167/jov.26.9.3}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1167/jov.26.9.3
+Texture-dependent color tolerances:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.1364/JOSAA.588315
+  classification_evidence: To test whether uniform-patch color tolerances transfer to textured stimuli, combines
+    ten textures with 11 color centers and 18 directions; 26 observers match differences to a 2.1 ΔE*ab anchor,
+    showing texture-dependent lightness, chroma and hue tolerances.
+  subtopics:
+  - observer-variation
+  first_published: '2026-03-31'
+  date_source: https://api.crossref.org/works/10.1364/josaa.588315
+  bibtex: "@misc{doi101364josaa588315,\n  title={Effect of texture on suprathreshold color-difference tolerances:\
+    \ dataset of visual tolerances},\n  author={Zhenhua Luo and Renzo Shamey},\n  year={2026},\n  doi={10.1364/josaa.588315},\n\
+    \  url={https://doi.org/10.1364/josaa.588315}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1364/josaa.588315
+Metamer mismatching and discrimination:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.1002/col.22976
+  classification_evidence: To explain why discrimination thresholds vary across color space, tests whether color
+    variability caused by metamer mismatching predicts color-difference ellipsoids; offers a theoretical account
+    complementary to formulas fitted to psychophysical judgments.
+  subtopics:
+  - observer-variation
+  first_published: '2025-01-24'
+  date_source: https://api.crossref.org/works/10.1002/col.22976
+  bibtex: "@misc{doi101002col22976,\n  title={Metamer Mismatching Predicts Color Difference Ellipsoids},\n  author={Emitis\
+    \ Roshan and Brian Funt},\n  year={2025},\n  doi={10.1002/col.22976},\n  url={https://doi.org/10.1002/col.22976}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.22976
+Histogram distance benchmark:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.1109/iccv.1999.790412
+  classification_evidence: Large-scale comparison of nine distribution dissimilarity measures (χ², Kolmogorov-Smirnov,
+    EMD, quadratic form, intersection, ...) for color and texture classification, retrieval and segmentation.
+  bibtex: "@misc{doi101109iccv1999790412,\n  title={Empirical evaluation of dissimilarity measures for color and\
+    \ texture},\n  author={J. Puzicha and J.M. Buhmann and Y. Rubner and C. Tomasi},\n  year={1999},\n  doi={10.1109/iccv.1999.790412},\n\
+    \  url={https://doi.org/10.1109/iccv.1999.790412}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/iccv.1999.790412
+STRESS:
+  types:
+  - metric
+  - evaluation
+  classification_source: https://doi.org/10.1364/JOSAA.24.001823
+  classification_evidence: The STRESS index (0 is perfect) for testing a color-difference formula against visual
+    data, with a statistical test for whether two formulas differ significantly.
+  first_published: '2007-06-13'
+  date_source: https://api.crossref.org/works/10.1364/josaa.24.001823
+  bibtex: "@misc{doi101364josaa24001823,\n  title={Measurement of the relationship between perceived and computed\
+    \ color differences},\n  author={Pedro A. García and Rafael Huertas and Manuel Melgosa and Guihua Cui},\n  year={2007},\n\
+    \  doi={10.1364/josaa.24.001823},\n  url={https://doi.org/10.1364/josaa.24.001823}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1364/josaa.24.001823
+RetargetMe:
+  types:
+  - dataset
+  - benchmark
+  - evaluation
+  classification_source: https://doi.org/10.1145/1882261.1866186
+  classification_evidence: User study of retargeting methods and of metrics that compare images with very different
+    geometry; EMD and SIFT-flow rankings agree best with users, ahead of BDS and edge histograms.
+  datasets:
+  - RetargetMe
+  dataset_source: https://doi.org/10.1145/1882261.1866186
+  dataset_evidence: 'Explicit association with RetargetMe: author resource release, benchmark or cited evaluation;
+    see the metric and dataset source descriptions.'
+  first_published: '2010-12-15'
+  date_source: https://api.crossref.org/works/10.1145/1882261.1866186
+  bibtex: "@misc{doi10114518822611866186,\n  title={A comparative study of image retargeting},\n  author={Michael\
+    \ Rubinstein and Diego Gutierrez and Olga Sorkine and Ariel Shamir},\n  year={2010},\n  doi={10.1145/1882261.1866186},\n\
+    \  url={https://doi.org/10.1145/1882261.1866186}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1145/1882261.1866186
+ΔE survey:
+  types:
+  - survey
+  classification_source: https://mgv.sggw.edu.pl/mgv20
+  classification_evidence: Review of perceptually uniform color spaces and ΔE formulas up to CIEDE2000, discussing
+    when two colors should be judged similar or distinct.
+MLLM IQA study:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.1007/978-3-031-72904-1_9
+  classification_evidence: Benchmarks MLLMs on quality tasks; on SPCD color differences GPT-4V reaches an SRCC of
+    only 0.122 and all models struggle with fine-grained comparison.
+  first_published: '2024-11-21'
+  date_source: https://api.crossref.org/works/10.1007/978-3-031-72904-1_9
+  bibtex: "@misc{doi10100797830317290419,\n  title={A Comprehensive Study of Multimodal Large Language Models for Image\
+    \ Quality Assessment},\n  author={Tianhe Wu and Kede Ma and Jie Liang and Yujiu Yang and Lei Zhang},\n  year={2024},\n\
+    \  doi={10.1007/978-3-031-72904-1_9},\n  url={https://doi.org/10.1007/978-3-031-72904-1_9}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1007/978-3-031-72904-1_9
+WCG / HDR ΔE evaluation:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.3390/jimaging10120317
+  classification_evidence: New psychophysical data over wide gamut, high luminance and small-to-large differences;
+    CAM16-UCS with a power correction generalizes best up to 1611 cd/m², but no model reaches the desired accuracy.
+  subtopics:
+  - hdr-wcg
+  first_published: '2024-12-10'
+  date_source: https://api.crossref.org/works/10.3390/jimaging10120317
+  bibtex: "@misc{doi103390jimaging10120317,\n  title={Evaluation of Color Difference Models for Wide Color Gamut\
+    \ and High Dynamic Range},\n  author={Olga Basova and Sergey Gladilin and Vladislav Kokhan and Mikhalina Kharkevich\
+    \ and Anastasia Sarycheva and Ivan Konovalenko and Mikhail Chobanu and Ilya Nikolaev},\n  year={2024},\n  doi={10.3390/jimaging10120317},\n\
+    \  url={https://doi.org/10.3390/jimaging10120317}\n}"
+  bibtex_source: https://api.crossref.org/works/10.3390/jimaging10120317
+Color difference in context:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.1007/978-3-031-72845-7_4
+  classification_evidence: The same color pair on different backgrounds gives very different judged differences,
+    suggesting that refining point-wise formulas further is of limited use without context.
+  subtopics:
+  - observer-variation
+  first_published: '2024-10-18'
+  date_source: https://api.crossref.org/works/10.1007/978-3-031-72845-7_4
+  bibtex: "@misc{doi10100797830317284574,\n  title={Color Difference in Context: an Experiment},\n  author={Lucia\
+    \ Becatti and Beatrice Sarti and Gabriele Simone and Alessandro Rizzi},\n  year={2024},\n  doi={10.1007/978-3-031-72845-7_4},\n\
+    \  url={https://doi.org/10.1007/978-3-031-72845-7_4}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1007/978-3-031-72845-7_4
+Color IQA survey:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.3390/jimaging11090307
+  classification_evidence: Survey of color image quality assessment methods, data sets and open problems.
+  first_published: '2025-09-08'
+  date_source: https://api.crossref.org/works/10.3390/jimaging11090307
+  bibtex: "@misc{doi103390jimaging11090307,\n  title={Research Progress on Color Image Quality Assessment},\n  author={Minjuan\
+    \ Gao and Chenye Song and Qiaorong Zhang and Xuande Zhang and Yankang Li and Fujiang Yuan},\n  year={2025},\n\
+    \  doi={10.3390/jimaging11090307},\n  url={https://doi.org/10.3390/jimaging11090307}\n}"
+  bibtex_source: https://api.crossref.org/works/10.3390/jimaging11090307
+Low-level vision tests of metrics:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.1109/qomex69967.2026.11618380
+  classification_evidence: Tests 34 metrics against contrast-sensitivity, masking and matching data; CIEDE2000 and
+    HyAB are far more sensitive to achromatic than to chromatic contrast, while S-CIELAB, FLIP, MS-SWD and ΔE ITP
+    behave the opposite way.
+  bibtex: "@misc{doi101109qomex69967202611618380,\n  title={Evaluating Quality Metrics Through the Lenses of Psychophysical\
+    \ Measurements of Low-Level Vision},\n  author={Dounia Hammou and Yancheng Cai and Pavan Madhusudanarao and\
+    \ Christos G. Bampis and Zhi Li and Rafał K. Mantiuk},\n  year={2026},\n  doi={10.1109/qomex69967.2026.11618380},\n\
+    \  url={https://doi.org/10.1109/qomex69967.2026.11618380}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/qomex69967.2026.11618380
+Hue non-uniformity perception:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.17289/jkscs.40.3.2026.08.81
+  classification_evidence: 2AFC experiment on display color non-uniformity; perception depends on the spatial pattern
+    of the differences, not only their mean, and neither CIEDE2000 nor a CSF-filtered variant predicts it fully.
+  first_published: '2026-08-31'
+  date_source: https://api.crossref.org/works/10.17289/jkscs.40.3.2026.08.81
+  bibtex: "@misc{doi1017289jkscs40320260881,\n  title={A study on Hue Non-Uniformity Perception in the Display -\
+    \ Comparing Perceptual Data and Color Difference Models},\n  author={JiSu Baek and YoungShin Kwak},\n  year={2026},\n\
+    \  doi={10.17289/jkscs.40.3.2026.08.81},\n  url={https://doi.org/10.17289/jkscs.40.3.2026.08.81}\n}"
+  bibtex_source: https://api.crossref.org/works/10.17289/jkscs.40.3.2026.08.81
+Uniformity error for color spaces:
+  types:
+  - evaluation
+  classification_source: https://doi.org/10.2352/ei.2026.38.10.hvei-237
+  classification_evidence: An error metric for how perceptually uniform a standard or HDR color space is.
+  subtopics:
+  - hdr-wcg
+  first_published: '2026-03-01'
+  date_source: https://api.crossref.org/works/10.2352/ei.2026.38.10.hvei-237
+  bibtex: "@misc{doi102352ei20263810hvei237,\n  title={A Perceptual Uniformity Error Metric for Standard and High\
+    \ Dynamic Range Colour Spaces},\n  author={Maryam Azimi and Minjung Kim and Graham D. Finlayson and Rafał K.\
+    \ Mantiuk},\n  year={2026},\n  doi={10.2352/ei.2026.38.10.hvei-237},\n  url={https://doi.org/10.2352/ei.2026.38.10.hvei-237}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.2352/ei.2026.38.10.hvei-237
+VLM psychophysics:
+  types:
+  - evaluation
+  classification_source: https://arxiv.org/abs/2603.24578
+  classification_evidence: Controlled paired comparisons of contrast, colorfulness and preference show that VLM
+    agreement with observers varies by attribute and that high self-consistency does not imply perceptual accuracy.
+ISO 20462-3 quality ruler:
+  types:
+  - standard
+  classification_source: https://www.iso.org/standard/54617.html
+  classification_evidence: Observers place a test image against a calibrated series of ruler images, giving scores
+    on the Standard Quality Scale (SQS), whose unit is one just-noticeable difference; parts 1 and 2 cover the overview
+    and the triplet comparison method.
+Recovery angular error:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1364/JOSAA.23.001008
+  classification_evidence: Angle between estimated and true illuminant RGB vectors, independent of intensity; argues
+    for summarizing errors by the median rather than the mean and for statistical tests when comparing algorithms.
+  subtopics:
+  - white-balance
+  first_published: '2006-05-01'
+  date_source: https://api.crossref.org/works/10.1364/josaa.23.001008
+  bibtex: "@misc{doi101364josaa23001008,\n  title={Reevaluation of color constancy algorithm performance},\n  author={Steven\
+    \ D. Hordley and Graham D. Finlayson},\n  year={2006},\n  doi={10.1364/josaa.23.001008},\n  url={https://doi.org/10.1364/josaa.23.001008}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.1364/josaa.23.001008
+Perceptual illuminant distances:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1364/JOSAA.26.002243
+  classification_evidence: Psychophysical test of how well distance measures between estimated and true illuminants,
+    angular error among them, predict observers' judgments of the corrected images.
+  subtopics:
+  - white-balance
+  first_published: '2009-09-25'
+  date_source: https://api.crossref.org/works/10.1364/josaa.26.002243
+  bibtex: "@misc{doi101364josaa26002243,\n  title={Perceptual analysis of distance measures for color constancy\
+    \ algorithms},\n  author={Arjan Gijsenij and Theo Gevers and Marcel P. Lucassen},\n  year={2009},\n  doi={10.1364/josaa.26.002243},\n\
+    \  url={https://doi.org/10.1364/josaa.26.002243}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1364/josaa.26.002243
+Reproduction angular error:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1109/TPAMI.2016.2582171
+  classification_evidence: Angle between the white surface as reproduced with the estimated illuminant and true
+    achromatic white, which tracks the visible error in the corrected image rather than in the illuminant.
+  subtopics:
+  - white-balance
+  first_published: '2017-07-01'
+  date_source: https://api.crossref.org/works/10.1109/tpami.2016.2582171
+  bibtex: "@misc{doi101109tpami20162582171,\n  title={The Reproduction Angular Error for Evaluating the Performance\
+    \ of Illuminant Estimation Algorithms},\n  author={Graham D. Finlayson and Roshanak Zakizadeh and Arjan Gijsenij},\n\
+    \  year={2017},\n  doi={10.1109/tpami.2016.2582171},\n  url={https://doi.org/10.1109/tpami.2016.2582171}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1109/tpami.2016.2582171
+MIS acceptability:
+  types:
+  - metric
+  classification_source: https://doi.org/10.2352/cic.2025.33.1.6
+  classification_evidence: To evaluate whether white-balance errors are acceptable, collects 3,465 observer trials
+    in single- and multi-illuminant scenes; proposes color-appearance weighting and a second correction incorporating
+    spatial and illuminance factors.
+  subtopics:
+  - white-balance
+  first_published: '2025-10-27'
+  date_source: https://api.crossref.org/works/10.2352/cic.2025.33.1.6
+  bibtex: "@misc{doi102352cic20253316,\n  title={Testing the Acceptability Prediction of Color Difference Models\
+    \ using the Multiple Illumination Scenarios (MIS) Dataset},\n  author={Zhiyu Chen and Chenyu Wang and Qiang\
+    \ Xu and Qiang Liu},\n  year={2025},\n  doi={10.2352/cic.2025.33.1.6},\n  url={https://doi.org/10.2352/cic.2025.33.1.6}\n\
+    }"
+  bibtex_source: https://api.crossref.org/works/10.2352/cic.2025.33.1.6
+Beyond angular error:
+  types:
+  - metric
+  classification_source: https://doi.org/10.1002/col.70084
+  classification_evidence: Splits the illuminant error in the camera (R/G, B/G) plane into components along and
+    perpendicular to the Planckian locus and weights the perpendicular one more, matching color-appearance error
+    better than angular error.
+  subtopics:
+  - white-balance
+  first_published: '2026-04-08'
+  date_source: https://api.crossref.org/works/10.1002/col.70084
+  bibtex: "@misc{doi101002col70084,\n  title={Beyond Angular Error: Rethinking Metric for White Balance and Its\
+    \ Effect on Image Color Appearance},\n  author={Minchen Wei and Ruikai He and Jinzhao Yue},\n  year={2026},\n\
+    \  doi={10.1002/col.70084},\n  url={https://doi.org/10.1002/col.70084}\n}"
+  bibtex_source: https://api.crossref.org/works/10.1002/col.70084
+RSPD:
+  first_published: '2026-11-16'
+  date_source: https://arxiv.org/abs/2611.21816
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Color-Metrics/blob/main/guide/literature-update-2026-11-26.md
+  bibtex: "@misc{arxiv261121816,\n  title={Rethinking Perceptual Similarity for Remote Sensing: Multi-Layer Attention\
+    \ Scoring and Human Preference Benchmarking},\n  author={Eli Underwood and Marc Bosch and Neil Joshi and Jeffrey\
+    \ Wen and Myron Brown},\n  year={2026},\n  eprint={2611.21816},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.21816}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2611.21816
+  resources_updated: '2026-11-26'
+  resources_source: https://github.com/pubgeo/rspd
+  types:
+  - metric
+  - benchmark
+  classification_source: https://arxiv.org/abs/2611.21816
+  classification_evidence: To evaluate generated remote-sensing imagery, averages seven calibrated RemoteCLIP attention-layer
+    distances and compares them against reference-conditioned human preferences across generation tasks. Its ordered
+    misregistration benchmark tests fidelity; the score is not a calibrated photographic color difference.
+Skin-tone cast diagnostic protocol:
+  first_published: '2026-11-17'
+  date_source: https://arxiv.org/abs/2611.22106
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Color-Metrics/blob/main/guide/literature-update-2026-11-26.md
+  bibtex: "@misc{arxiv261122106,\n  title={Diagnosing and Correcting Skin-Tone Color Casts in Ultra-Lightweight\
+    \ Photo Retouching Networks},\n  author={Choulhyouc Lee},\n  year={2026},\n  eprint={2611.22106},\n  archivePrefix={arXiv},\n\
+    \  url={https://arxiv.org/abs/2611.22106}\n}"
+  bibtex_source: https://arxiv.org/abs/2611.22106
+  types:
+  - protocol
+  - evaluation
+  classification_source: https://arxiv.org/abs/2611.22106
+  classification_evidence: To expose skin casts hidden by whole-frame PSNR/SSIM, uses a ground-truth-anchored, white-balance-free
+    protocol and skin-region signed color diagnostics. An asymmetric green-excess loss reduces green casts but can
+    overcorrect neutral skin; signed bias reduction is distinct from total color fidelity.
+  subtopics:
+  - photographic-color
+  - regional-color
+Acousto-optic colorimeter validation:
+  first_published: '2026-11-06'
+  date_source: https://arxiv.org/abs/2611.09144
+  added: '2026-11-26'
+  added_source: https://github.com/RoryLi98/Awesome-Color-Metrics/blob/main/guide/literature-update-2026-11-26.md
+  bibtex: "@misc{arxiv261109144,\n  title={An acousto-optic colorimeter for color psychophysics},\n  author={Sergey\
+    \ Korchagin and Georgiy Lobarev and Pavel Aksentsev and Pavel Maximov and Maria Gracheva and Olga Polschikova\
+    \ and Egor Ershov},\n  year={2026},\n  eprint={2611.09144},\n  archivePrefix={arXiv},\n  url={https://arxiv.org/abs/2611.09144}\n\
+    }"
+  bibtex_source: https://arxiv.org/abs/2611.09144
+  resources_updated: '2026-11-26'
+  resources_source: https://github.com/createcolor/aoc-color-psychophysics
+  types:
+  - evaluation
+  - dataset
+  classification_source: https://arxiv.org/abs/2611.09144
+  classification_evidence: To extend color-difference experiments beyond fixed display primaries, validates a programmable
+    four-band acousto-optic stimulus generator and compares primary-selection criteria. Instrument measurements
+    and individual-observer simulations quantify reproduction accuracy and observer disagreement; this is an experimental
+    measurement study, not a whole-image difference score.
+  subtopics:
+  - observer-variation
+  datasets:
+  - AOC colorimeter validation data
+  dataset_source: https://github.com/createcolor/aoc-color-psychophysics
+  dataset_evidence: 'Explicit association with AOC colorimeter validation data: author resource release, benchmark
+    or cited evaluation; see the metric and dataset source descriptions.'

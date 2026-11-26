@@ -119,3 +119,13 @@
   size: 1,035 triplets with expert forced-choice votes
   url: https://live.ece.utexas.edu/research/NVS_NAR_IQA/NVS-NAR-IQA.html
   use: Testing metrics that accept non-aligned references (NOVA, CrossScore, ST-LPIPS); access via a Google Form
+- name: AOC colorimeter validation data
+  year: 2026
+  source: Acousto-optic colorimeter validation
+  task: study
+  capture: Programmable acousto-optic colorimeter and reference-display calibration, spectra and repeated xyY color-pair
+    measurements
+  size: Five CIE color centers; 14 measurement blocks over 54 hours for the AOC validation
+  url: https://github.com/createcolor/aoc-color-psychophysics#data
+  use: Reproducing stimulus accuracy and observer-dependent color-difference experiments; measurement data and device
+    model, not a photographic difference benchmark

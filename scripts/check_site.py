@@ -110,6 +110,40 @@ class SiteContract(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'missing Chinese tldr'):
                 localization.chinese(self.source)
 
+    def test_dates_citations_and_classifications_are_language_neutral(self):
+        en, zh = self.pages
+        for a,b in zip(en.payload['papers'],zh.payload['papers'],strict=True):
+            for key in ('id','published','added','updated','types','subtopics','ds','bib','bibSource','run'):
+                self.assertEqual(a[key],b[key])
+        names={p['name']:p for p in en.payload['papers']}
+        self.assertEqual(names['RSPD']['year'],2027)
+        self.assertEqual(names['RSPD']['published'],'2026-11-16')
+        self.assertEqual(names['RSPD']['align'],'pixel')
+        self.assertEqual(names['RSPD']['color'],'partial')
+        self.assertNotIn('RSPD', {d['name'] for d in en.payload['datasets']})
+        self.assertIn('SPCD',names['MS-SWD']['ds'])
+        self.assertEqual(len({p['id'] for p in en.payload['papers']}),len(names))
+
+    def test_metadata_rejects_invalid_dates_sources_and_dataset_names(self):
+        d=copy.deepcopy(self.source)
+        d['catalog']['RSPD']['first_published']='2026-02-30'
+        d['catalog']['RSPD'].pop('added_source')
+        d['catalog']['RSPD']['datasets']=['Unreleased benchmark']
+        d['catalog']['RSPD']['types']=['unknown-type']
+        errors=color_data.validate(d)
+        self.assertTrue(any('non-future ISO date' in e for e in errors))
+        self.assertTrue(any('added needs a source URL' in e for e in errors))
+        self.assertTrue(any('unknown dataset' in e for e in errors))
+        self.assertTrue(any('unknown types value' in e for e in errors))
+
+    def test_duplicate_publication_identity_is_rejected(self):
+        d=copy.deepcopy(self.source)
+        p=copy.deepcopy(next(p for _,p in color_data.all_metrics(d) if p['name']=='RSPD'))
+        p['name']='Accidental duplicate'
+        p['paper'] += 'v2'
+        d['metrics']['friqa'].append(p)
+        self.assertTrue(any('Duplicate publication' in e for e in color_data.validate(d)))
+
 
 if __name__ == '__main__':
     unittest.main()
